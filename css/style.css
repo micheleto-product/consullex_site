@@ -52,9 +52,47 @@ a { text-decoration: none; }
 .qr-card img { width: 100px; height: 100px; }
 .qr-card p { font-size: 0.75rem; color: var(--text-muted); margin-top: 10px; margin-bottom: 0;}
 
-/* Trusted By */
-.trusted-by { padding: 40px 5%; border-bottom: 1px solid var(--border-color); text-align: center; }
-.logos-grid { display: flex; justify-content: space-between; align-items: center; color: var(--text-muted); font-weight: 600; font-size: 1.2rem; opacity: 0.6; }
+/* Trusted By (Logos de Empresas) */
+.trusted-by { 
+    padding: 50px 5%; 
+    border-bottom: 1px solid var(--border-color); 
+    text-align: center; 
+    background: var(--bg-white);
+}
+
+.trusted-title {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--text-muted);
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.logos-grid { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.company-logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    opacity: 0.5;
+    letter-spacing: -0.5px;
+    transition: all 0.3s ease;
+    cursor: default;
+    font-family: 'Inter', sans-serif;
+}
+
+.company-logo:hover {
+    opacity: 1;
+    color: var(--primary-main);
+    transform: translateY(-2px);
+}
 
 /* Stats Section (Fundo Azul Claro) */
 .stats-section { display: flex; padding: 100px 5%; background: var(--primary-light); align-items: center; gap: 60px; }
@@ -90,23 +128,114 @@ a { text-decoration: none; }
 .test-arrows button { background: transparent; border: 1px solid rgba(255,255,255,0.3); color: white; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; transition: 0.3s; }
 .test-arrows button:hover { border-color: var(--accent-gold); color: var(--accent-gold); }
 
-/* Features List Section */
-.features-list-section { display: flex; padding: 100px 5%; gap: 80px; align-items: center; }
-.features-image { flex: 1; position: relative; }
-.floating-data { position: absolute; background: var(--bg-white); padding: 15px 25px; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); border-left: 4px solid var(--accent-gold); }
-.d1 { top: 40px; left: -40px; }
-.d2 { bottom: 60px; right: -40px; }
-.floating-data span { display: block; font-size: 0.8rem; color: var(--text-muted); margin-bottom: 5px; }
-.floating-data strong { font-size: 1.2rem; color: var(--primary-main); }
-.features-text { flex: 1.2; }
-.features-text h2 { font-size: 2.5rem; color: var(--primary-dark); margin-bottom: 40px; font-weight: 400; }
-.features-text h2 strong { color: var(--primary-main); }
-.f-list { display: flex; flex-direction: column; gap: 20px; }
-.f-item { display: flex; gap: 20px; align-items: flex-start; padding: 25px; border-radius: 12px; transition: 0.3s; border: 1px solid transparent; }
-.f-item:hover { background: var(--bg-gray); border-color: var(--border-color); }
-.f-icon { font-size: 1.5rem; }
-.f-desc h4 { color: var(--primary-dark); margin-bottom: 8px; font-size: 1.1rem;}
-.f-desc p { color: var(--text-muted); font-size: 0.95rem; line-height: 1.5; }
+/* Ajuste na Seção de Features */
+.features-list-section { 
+    display: flex; 
+    padding: 100px 5%; 
+    gap: 80px; 
+    align-items: center; 
+}
+
+.features-image { 
+    flex: 1; 
+    position: relative; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.features-image .main-img {
+    width: 100%;
+    max-width: 480px;
+    height: 480px;
+    border-radius: 20px;
+    object-fit: cover;
+    display: block;
+}
+
+.floating-data { 
+    position: absolute; 
+    background: var(--bg-white); 
+    padding: 15px 25px; 
+    border-radius: 12px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+    border-left: 4px solid var(--accent-gold); 
+    z-index: 2;
+}
+
+.d1 { 
+    top: 40px; 
+    left: -20px; 
+}
+
+.d2 { 
+    bottom: 40px; 
+    right: -20px; 
+}
+
+.floating-data span { 
+    display: block; 
+    font-size: 0.8rem; 
+    color: var(--text-muted); 
+    margin-bottom: 5px; 
+}
+
+.floating-data strong { 
+    font-size: 1.2rem; 
+    color: var(--primary-main); 
+}
+
+.features-text { 
+    flex: 1.2; 
+}
+
+.features-text h2 { 
+    font-size: 2.5rem; 
+    color: var(--primary-dark); 
+    margin-bottom: 40px; 
+    font-weight: 400; 
+}
+
+.features-text h2 strong { 
+    color: var(--primary-main); 
+}
+
+.f-list { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 20px; 
+}
+
+.f-item { 
+    display: flex; 
+    gap: 20px; 
+    align-items: flex-start; 
+    padding: 25px; 
+    border-radius: 12px; 
+    transition: 0.3s; 
+    border: 1px solid transparent; 
+}
+
+.f-item:hover { 
+    background: var(--bg-gray); 
+    border-color: var(--border-color); 
+}
+
+.f-icon { 
+    font-size: 1.5rem; 
+}
+
+.f-desc h4 { 
+    color: var(--primary-dark); 
+    margin-bottom: 8px; 
+    font-size: 1.1rem;
+}
+
+.f-desc p { 
+    color: var(--text-muted); 
+    font-size: 0.95rem; 
+    line-height: 1.5; 
+}
 
 /* Lead Capture Section */
 .lead-capture-dark { display: flex; padding: 100px 10%; background: var(--primary-dark); color: var(--bg-white); align-items: center; gap: 80px; }
