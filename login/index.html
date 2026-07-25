@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consullex | Login Seguro</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Adicionando a fonte premium Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="auth-page">
+    
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            
+            <div class="auth-header">
+                <div class="logo">CONSULLEX</div>
+                <p>Conexão ética e transparente</p>
+            </div>
+
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="user">E-mail profissional</label>
+                    <input type="email" id="user" placeholder="nome@empresa.com.br" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="pass">Senha</label>
+                    <input type="password" id="pass" placeholder="••••••••" required>
+                </div>
+
+                <div class="auth-actions">
+                    <label class="remember">
+                        <input type="checkbox"> Lembrar-me
+                    </label>
+                    <a href="#" class="forgot-pass">Esqueci minha senha</a>
+                </div>
+
+                <button type="submit" class="btn-primary btn-block">Entrar no painel</button>
+            </form>
+
+            <div class="auth-footer">
+                <p>Ainda não tem conta? <a href="index.html">Solicite uma demonstração</a></p>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

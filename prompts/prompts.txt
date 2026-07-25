@@ -1,0 +1,90 @@
+Essa é, sem dúvida, a estratégia mais inteligente e profissional para trabalhar com LLMs em projetos de código. Dividir o escopo em sprints garante que o modelo não perca o contexto, não corte o código pela metade e mantenha a qualidade altíssima em cada detalhe.
+
+Vou te entregar dois blocos: o Prompt para o ChatGPT (para gerar a arquitetura da informação visualmente) e os Prompts para o Claude, divididos em 4 Sprints lógicos para você ir alimentando ele aos poucos.
+
+Parte 1: Prompt para o ChatGPT (Arquitetura da Informação)
+Este prompt foi desenhado para que o ChatGPT atue como um Arquiteto de Informação e gere um mapa mental/fluxograma da sua plataforma.
+
+Copie e cole no ChatGPT:
+
+"Atue como um Arquiteto de Informação Sênior e Head de Produto. Estou construindo o front-end web de uma LegalTech chamada 'Consullex', inspirada na jornada de usuário do Zenklub. O foco é conectar clientes (pessoas físicas e empresas) a advogados de forma ética (padrão OAB), segura e premium.
+
+Preciso que você gere um mapa visual da Arquitetura da Informação (Sitemap / Fluxo de Navegação) contendo apenas o escopo de Front-end estático.
+
+Estrutura básica esperada:
+
+Área Deslogada: Home (Landing Page), Modal de Login/Seleção de Perfil, Página de Login, Página de Cadastro.
+
+Área de Descoberta: Busca de Especialistas (com filtros) e Página de Perfil do Advogado (com calendário de agendamento).
+
+Área Logada (Dashboards): Painel do Cliente/Empresa (Minhas Consultorias, Histórico).
+
+Entregáveis que eu preciso:
+
+Escreva o código do fluxograma usando Mermaid.js para que eu possa visualizar o gráfico aqui mesmo no chat.
+
+Se você tiver o DALL-E ativado, gere uma representação visual (imagem) de um wireflow/sitemap profissional em tons de azul marinho, dourado e cinza, mostrando as conexões entre essas telas."
+
+Parte 2: Prompts para o Claude (Estratégia de Sprints)
+No Claude, inicie um novo chat (ou Project) e faça o upload dos seus arquivos atuais (index.html, login.html, style.css e script.js). Use um prompt por vez e só avance para o próximo quando o código do anterior estiver testado e funcionando.
+
+Sprint 1: A Página de Busca e Filtros (O Coração da Plataforma)
+Copie e cole no Claude (Sprint 1):
+
+"Atue como um Engenheiro Front-end Sênior. Estou anexando os arquivos base do meu projeto 'Consullex' (LegalTech premium inspirada no Zenklub). O escopo é 100% front-end estático (HTML, CSS, JS Vanilla).
+
+Objetivo desta Sprint: Criar a página de Busca de Advogados (busca.html).
+
+Requisitos:
+
+Use a mesma Navbar e Footer que já existem no meu arquivo.
+
+Crie um layout com uma Barra Lateral (ou topo) de Filtros (Especialidade, Preço, Tipo de Atendimento).
+
+Crie o Grid de Resultados com os cartões (cards) dos advogados.
+
+No script.js, expanda aquele array de advogados que eu comecei. Adicione uns 5 perfis fictícios com foto (use placeholders como 'https://via.placeholder.com/150'), nome, especialidade, bio curta, valor da consulta e nota (ex: 5.0).
+
+Crie a função no JS que renderiza esses cards dinamicamente no grid.
+
+Mantenha a paleta do meu CSS (Azul Marinho --primary-dark, Dourado --accent-gold). Entregue os códigos completos para a atualização do HTML, CSS e JS."
+
+Sprint 2: A Página de Perfil e Agendamento
+Copie e cole no Claude (Sprint 2):
+
+"Excelente. Agora vamos para a Sprint 2: Página de Perfil do Especialista (perfil.html).
+Esta é a página para onde o usuário é direcionado ao clicar no card do advogado na página de busca.
+
+Requisitos:
+
+A página deve ter um layout limpo, dividido em duas colunas principais (desktop):
+
+Coluna Esquerda (Detalhes): Foto maior, Nome, Título, Bio completa, Abordagem de trabalho e Formação acadêmica (lembre-se do tom ético da OAB, focado em currículo e especialidade).
+
+Coluna Direita (Agendamento): Uma interface visual que simule um calendário/agenda (igual ao Zenklub). O usuário deve poder clicar em um dia, ver horários disponíveis (ex: 14:00, 15:30) e clicar em 'Agendar'.
+
+Adicione ao script.js a lógica para que, ao clicar em 'Agendar' após escolher o horário, um Modal de Sucesso (elegante, com nossa identidade) apareça confirmando a solicitação de agenda.
+
+Me dê o HTML da perfil.html, o CSS para os elementos novos (perfil e calendário) e as funções do JS."
+
+Sprint 3: O Dashboard do Cliente (Pós-login)
+Copie e cole no Claude (Sprint 3):
+
+"Perfeito. O agendamento está fluido. Agora vamos para a Sprint 3: O Dashboard do Cliente (dashboard.html).
+Esta é a tela que o usuário vê assim que faz o login pela nossa página de autenticação.
+
+Requisitos:
+
+Mude a Navbar para o estado 'Logado' (remova botões de cadastro/login e coloque um avatar circular com menu dropdown simulado).
+
+O corpo do Dashboard deve ter uma navegação em abas (Tabs) feita com JavaScript Vanilla:
+
+Aba 1: Próximas Consultorias: Exiba um card destacado com a próxima reunião agendada (Nome do advogado, dia, hora e um botão inativo 'Entrar na Sala - Disponível 5min antes').
+
+Aba 2: Histórico: Uma tabela ou lista simples com agendamentos passados.
+
+Mantenha tudo responsivo e extremamente clean. A sensação deve ser de organização e tranquilidade para o cliente.
+
+Forneça o HTML do Dashboard, o CSS e o JS responsável pelo funcionamento das abas."
+
+Com essa divisão, o Claude vai processar apenas um pedaço complexo de tela por vez. Isso evita que ele gere classes CSS conflitantes ou que o JavaScript pare de funcionar no meio do caminho. Se precisar de ajustes finos em alguma dessas Sprints, traga o código gerado de volta para mim e nós lapidamos juntos!

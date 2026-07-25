@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consullex | Saúde Jurídica para sua Empresa</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navegação -->
+    <header class="navbar">
+        <div class="logo">CONSULLEX</div>
+        <nav class="nav-links">
+            <a href="#solucoes">Soluções</a>
+            <a href="#como-funciona">Como funciona</a>
+            <a href="#depoimentos">Casos de Sucesso</a>
+            <a href="#" class="btn-outline">Sou Advogado</a>
+            <a href="#" class="btn-primary">Entrar</a>
+        </nav>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="badge">A SOLUÇÃO COMPLETA PARA EMPRESAS</span>
+            <h1>Segurança jurídica que potencializa negócios e pessoas</h1>
+            <p>Da prevenção de riscos ao suporte consultivo: uma jornada estruturada aliando tecnologia, dados e conformidade ética.</p>
+            <button class="btn-primary btn-large">Quero conhecer para minha empresa</button>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32d7?auto=format&fit=crop&w=600" alt="Consultoria Executiva">
+        </div>
+    </section>
+
+    <!-- 2. Barra de Impacto (Números) -->
+    <section class="impact-bar">
+        <div class="impact-grid">
+            <div class="impact-card dark">
+                <h2>+1.200</h2>
+                <p>empresas potencializam sua segurança e resultados.</p>
+            </div>
+            <div class="impact-card purple">
+                <h2>+15.000</h2>
+                <p>contratos e riscos analisados por mês.</p>
+            </div>
+            <div class="impact-card red">
+                <h2>+800</h2>
+                <p>advogados especialistas credenciados pela OAB.</p>
+            </div>
+            <div class="impact-card light-purple">
+                <h2>#1</h2>
+                <p>O maior benefício de saúde jurídica do Brasil.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Solução B2B -->
+    <section id="solucoes" class="feature-split">
+        <div class="feature-image">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600" alt="Profissional">
+            <div class="overlay-text">
+                <h2>Mais resultado, menos complicação</h2>
+                <div class="tags">
+                    <span>Criptografia de ponta</span>
+                    <span>Conformidade LGPD</span>
+                </div>
+            </div>
+        </div>
+        <div class="feature-list">
+            <div class="list-item">
+                <div class="icon">📄</div>
+                <div>
+                    <h3>Diagnóstico inteligente</h3>
+                    <p>Mapeamento de passivos trabalhistas e adequação à LGPD.</p>
+                </div>
+            </div>
+            <div class="list-item">
+                <div class="icon">⏱️</div>
+                <div>
+                    <h3>Atendimento especializado</h3>
+                    <p>Em até 24h para casos críticos, com canal direto para o time jurídico.</p>
+                </div>
+            </div>
+            <div class="list-item">
+                <div class="icon">📊</div>
+                <div>
+                    <h3>Gestão do benefício</h3>
+                    <p>Em tempo real com analytics e relatórios preditivos de riscos.</p>
+                </div>
+            </div>
+            <div class="list-item">
+                <div class="icon">💰</div>
+                <div>
+                    <h3>Economia comprovada</h3>
+                    <p>Redução drástica em multas, processos e inflação jurídica.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Metodologia / Accordion -->
+    <section id="como-funciona" class="methodology">
+        <div class="meth-header">
+            <span class="badge">COMPLIANCE NA PRÁTICA</span>
+            <h2>Sua empresa pronta para escalar com segurança estruturada</h2>
+        </div>
+        <div class="accordion-container">
+            <div class="accordion" onclick="toggleAccordion(this)">
+                <h3>1. Mapeamento de Riscos</h3>
+                <span class="icon-plus">+</span>
+            </div>
+            <div class="panel"><p>Auditoria completa da documentação atual da empresa e análise de contratos vigentes.</p></div>
+            
+            <div class="accordion" onclick="toggleAccordion(this)">
+                <h3>2. Diagnóstico e Parecer</h3>
+                <span class="icon-plus">+</span>
+            </div>
+            <div class="panel"><p>Relatório detalhado apontando vulnerabilidades fiscais, trabalhistas e societárias.</p></div>
+
+            <div class="accordion" onclick="toggleAccordion(this)">
+                <h3>3. Plano de Ação Contínuo</h3>
+                <span class="icon-plus">+</span>
+            </div>
+            <div class="panel"><p>Acesso à nossa rede de especialistas para resolver os problemas encontrados e manter o compliance em dia.</p></div>
+        </div>
+    </section>
+
+    <!-- 5. Depoimentos -->
+    <section id="depoimentos" class="testimonials">
+        <h2>Escolhido por lideranças que priorizam segurança e pessoas</h2>
+        <div class="test-grid">
+            <div class="test-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"A Consullex foi a mudança que fez toda a diferença. O benefício que mais contribuiu para a atração de talentos seniores na nossa empresa."</p>
+                <div class="author">
+                    <strong>Isabela Nascimento</strong>
+                    <span>Head of People & Culture</span>
+                </div>
+            </div>
+            <div class="test-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Ferramenta acessível que nos ajuda a mapear os temas críticos de contratos e orientar decisões de prevenção corporativa."</p>
+                <div class="author">
+                    <strong>Douglas Pereira</strong>
+                    <span>VP de Recursos Humanos</span>
+                </div>
+            </div>
+            <div class="test-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"O impacto fica evidente no dia a dia. Temos muito mais segurança nas negociações sabendo que o time tem suporte em 24h."</p>
+                <div class="author">
+                    <strong>Nara Zarino</strong>
+                    <span>Head of Operations</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Captura de Lead (Formulário) -->
+    <section class="lead-capture">
+        <div class="lead-content">
+            <span class="badge badge-light">VAMOS CONVERSAR</span>
+            <h2>Agende um papo com nossos especialistas</h2>
+            <p>Preencha o formulário para descobrir o plano ideal.</p>
+        </div>
+        <div class="lead-form-container">
+            <form id="leadForm" onsubmit="submitForm(event)">
+                <label for="email">E-mail profissional*</label>
+                <input type="email" id="email" placeholder="nome@empresa.com.br" required>
+                
+                <div class="progress-bar"><div class="progress"></div></div>
+                <span class="step-text">1/4</span>
+                
+                <button type="submit" class="btn-primary">Próximo</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

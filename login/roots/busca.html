@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consullex - Busca de Especialistas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            /* Consullex Branding Colors - Professional LegalTech */
+            --primary: #1e293b; /* Slate 800 - Navy */
+            --primary-light: #334155;
+            --accent: #d4af37; /* Gold */
+            --bg-color: #f4f4f6;
+            --white: #ffffff;
+            --text-dark: #0f172a;
+            --text-gray: #64748b;
+            --border-color: #e2e8f0;
+            --success: #10b981;
+            --success-bg: #d1fae5;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background-color: var(--bg-color); color: var(--text-dark); }
+
+        /* Header Section */
+        .top-header {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 16px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo { font-size: 24px; font-weight: 700; color: var(--white); display: flex; align-items: center; gap: 10px; }
+        .logo i { color: var(--accent); }
+        .header-actions { display: flex; gap: 16px; }
+        .btn-outline { border: 1px solid var(--white); color: var(--white); background: transparent; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 500; transition: 0.2s;}
+        .btn-outline:hover { background: rgba(255,255,255,0.1); }
+        .btn-solid { background: var(--white); color: var(--primary); border: none; padding: 8px 20px; border-radius: 6px; cursor: pointer; font-weight: 600; }
+
+        /* Search Section (Replicating Zenklub Structure) */
+        .search-section {
+            background-color: var(--primary);
+            padding: 20px 40px 40px;
+            color: var(--white);
+        }
+        
+        .search-bar-container {
+            display: flex;
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+        }
+        .search-input-group {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            padding: 0 20px;
+            border-right: 1px solid var(--border-color);
+        }
+        .search-input-group i { color: var(--text-gray); margin-right: 12px; font-size: 18px; }
+        .search-input-group input {
+            width: 100%;
+            padding: 20px 0;
+            border: none;
+            outline: none;
+            font-size: 15px;
+            color: var(--text-dark);
+        }
+        .search-input-group input::placeholder { color: #94a3b8; }
+        
+        .search-dropdown {
+            padding: 0 24px;
+            border-right: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            background: var(--white);
+            cursor: pointer;
+            color: var(--text-dark);
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .search-dropdown select { border: none; outline: none; background: transparent; cursor: pointer; font-weight: 500; padding: 20px 0; color: var(--text-dark); appearance: none; padding-right: 20px; }
+        
+        .search-filter-btn {
+            padding: 20px 32px;
+            background: var(--white);
+            color: var(--text-dark);
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+        }
+        .search-filter-btn:hover { background: #f8fafc; }
+
+        .quick-filters {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 32px;
+            font-size: 14px;
+        }
+        .quick-filters > span { font-weight: 500; }
+        .quick-filter-btn {
+            background: transparent;
+            border: 1px solid rgba(255,255,255,0.4);
+            color: var(--white);
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.2s;
+        }
+        .quick-filter-btn:hover { background: rgba(255,255,255,0.1); border-color: var(--white); }
+
+        .search-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+            border-top: 1px solid rgba(255,255,255,0.15);
+            padding-top: 24px;
+        }
+        .meta-left { display: flex; align-items: center; gap: 8px; font-weight: 500; }
+        .meta-right { display: flex; align-items: center; gap: 32px; font-weight: 500; }
+        
+        .toggle-switch { display: flex; align-items: center; gap: 12px; }
+        .toggle-bg { width: 44px; height: 24px; background: rgba(255,255,255,0.3); border-radius: 12px; position: relative; cursor: pointer; transition: 0.3s; }
+        .toggle-knob { width: 18px; height: 18px; background: var(--white); border-radius: 50%; position: absolute; top: 3px; left: 3px; transition: 0.3s; }
+        
+        .view-toggles { display: flex; gap: 16px; font-size: 20px; }
+        .view-btn { background: none; border: none; color: rgba(255,255,255,0.4); cursor: pointer; transition: 0.2s; }
+        .view-btn:hover { color: rgba(255,255,255,0.8); }
+        .view-btn.active { color: var(--white); }
+
+        /* Main Content */
+        .main-content { padding: 40px; max-width: 1400px; margin: 0 auto; }
+        .results-count { margin-bottom: 24px; color: var(--text-gray); font-size: 15px; }
+
+        /* Card System */
+        .cards-container { display: grid; gap: 24px; }
+        
+        /* State: Grid View */
+        .cards-container.grid-view { grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); }
+        
+        /* State: List View */
+        .cards-container.list-view { grid-template-columns: 1fr; }
+        .card-wrapper { display: flex; gap: 24px; align-items: stretch; }
+        .cards-container.list-view .card { width: 500px; flex-shrink: 0; }
+        
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            width: 100%;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .card-header { display: flex; gap: 16px; margin-bottom: 20px; }
+        .card-photo { width: 88px; height: 88px; border-radius: 8px; object-fit: cover; }
+        .card-info { flex: 1; }
+        .card-info h3 { font-size: 18px; font-weight: 600; color: var(--text-dark); margin-bottom: 4px; display: flex; align-items: center; justify-content: space-between; }
+        .card-info .role { font-size: 15px; color: var(--text-gray); margin-bottom: 4px; }
+        .card-info .creden { font-size: 13px; color: var(--text-gray); margin-bottom: 10px; }
+        .badge { display: inline-block; background: var(--primary); color: var(--white); font-size: 11px; padding: 4px 8px; border-radius: 4px; margin-bottom: 10px; font-weight: 500; }
+        .video-btn { background: var(--bg-color); border: none; color: var(--text-dark); padding: 8px 12px; border-radius: 6px; font-size: 13px; cursor: pointer; font-weight: 500; display: inline-flex; align-items: center; gap: 8px; transition: 0.2s;}
+        .video-btn:hover { background: #e2e8f0; }
+        .video-btn i { color: #ef4444; font-size: 16px;}
+
+        .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+        .tag { background: var(--bg-color); color: var(--text-gray); font-size: 12px; padding: 6px 12px; border-radius: 20px; font-weight: 500; }
+        
+        .bio { font-size: 14px; color: var(--text-gray); line-height: 1.6; margin-bottom: 20px; flex-grow: 1; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+        
+        .stats { display: flex; gap: 20px; font-size: 13px; color: var(--text-gray); margin-bottom: 24px; font-weight: 500; }
+        .stats i.fa-star { color: #f59e0b; }
+        
+        .card-footer { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: 20px; }
+        .duration { font-size: 14px; color: var(--text-gray); font-weight: 500; }
+        .price { font-size: 18px; font-weight: 700; color: var(--success); background: var(--success-bg); padding: 6px 16px; border-radius: 6px; }
+        
+        .fav-btn { background: none; border: none; color: var(--text-gray); font-size: 20px; cursor: pointer; transition: 0.2s; }
+        .fav-btn:hover { color: #ef4444; }
+
+        /* Calendar List View Extension (Matches Zenklub right-side calendar) */
+        .calendar-section {
+            display: none;
+            background: var(--white);
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            flex: 1;
+            min-width: 400px;
+            flex-direction: column;
+        }
+        .cards-container.list-view .calendar-section { display: flex; }
+        
+        .cal-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+        .cal-nav { background: var(--bg-color); border: none; width: 36px; height: 36px; border-radius: 8px; cursor: pointer; display: flex; align-items: center; justify-content: center; color: var(--primary); transition: 0.2s; }
+        .cal-nav:hover { background: #e2e8f0; }
+        .cal-days { display: flex; gap: 8px; flex: 1; justify-content: space-between; padding: 0 20px; }
+        .cal-day { text-align: center; flex: 1; padding: 8px 0; border-radius: 8px; }
+        .cal-day span { display: block; font-size: 12px; color: var(--text-gray); text-transform: uppercase; margin-bottom: 4px; font-weight: 600;}
+        .cal-day strong { font-size: 18px; color: var(--text-dark); }
+        
+        .cal-slots { display: flex; gap: 12px; justify-content: space-between; padding: 0 20px; flex-grow: 1;}
+        .slot-col { display: flex; flex-direction: column; gap: 10px; flex: 1; }
+        .slot { background: var(--white); border: 1px solid var(--border-color); padding: 10px 0; text-align: center; border-radius: 6px; font-size: 14px; color: var(--text-dark); cursor: pointer; transition: 0.2s; font-weight: 500;}
+        .slot:hover { border-color: var(--primary); color: var(--primary); background: #f8fafc;}
+        .slot.empty { opacity: 0; pointer-events: none; }
+        
+        .cal-footer { margin-top: auto; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: 20px; }
+        .btn-agendar { background: #cbd5e1; color: var(--white); border: none; padding: 12px 32px; border-radius: 6px; font-weight: 600; cursor: not-allowed; transition: 0.2s; font-size: 15px;}
+
+        /* Sidebar Overlay Filters (Replicating "Todos os Filtros") */
+        .sidebar {
+            position: fixed; top: 0; right: -420px; width: 420px; height: 100vh;
+            background: var(--white); box-shadow: -4px 0 25px rgba(0,0,0,0.1);
+            z-index: 1000; transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1); display: flex; flex-direction: column;
+        }
+        .sidebar.open { right: 0; }
+        .sidebar-header { padding: 24px; border-bottom: 1px solid var(--border-color); display: flex; align-items: center; justify-content: space-between; font-size: 18px; font-weight: 600; }
+        .sidebar-close { background: none; border: none; font-size: 24px; cursor: pointer; color: var(--text-gray); }
+        .sidebar-content { padding: 32px 24px; overflow-y: auto; flex: 1; }
+        
+        .filter-group { margin-bottom: 32px; }
+        .filter-group h4 { font-size: 16px; margin-bottom: 16px; color: var(--text-dark); }
+        .filter-item { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; cursor: pointer; font-size: 15px; color: #334155;}
+        .filter-item input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--primary); cursor: pointer; }
+        .filter-more { color: var(--text-dark); font-weight: 600; font-size: 14px; background: none; border: none; cursor: pointer; display: flex; align-items: center; gap: 6px; margin-top: 8px;}
+        
+        .sidebar-footer { padding: 24px; border-top: 1px solid var(--border-color); display: flex; justify-content: space-between; gap: 16px; background: var(--white);}
+        .btn-clear { flex: 1; background: transparent; border: none; color: var(--primary); font-weight: 600; cursor: pointer; font-size: 15px;}
+        .btn-apply { flex: 2; background: var(--primary); color: var(--white); border: none; padding: 14px; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 15px;}
+        
+        .overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 999; display: none; opacity: 0; transition: 0.3s; }
+        .overlay.show { display: block; opacity: 1; }
+    </style>
+</head>
+<body>
+
+    <!-- Sidebar & Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <button class="sidebar-close" id="closeSidebar"><i class="fas fa-times"></i></button>
+            <span>Todos os filtros</span>
+            <div style="width: 24px;"></div>
+        </div>
+        <div class="sidebar-content">
+            <div class="filter-group">
+                <h4>Atendimento Empresarial (B2B)</h4>
+                <label class="filter-item"><span>Startups e Scale-ups</span> <input type="checkbox"></label>
+                <label class="filter-item"><span>Sociedades Anônimas (S.A.)</span> <input type="checkbox"></label>
+                <label class="filter-item"><span>Empresas Familiares</span> <input type="checkbox"></label>
+                <label class="filter-item"><span>Multinacionais</span> <input type="checkbox"></label>
+            </div>
+            
+            <div class="filter-group">
+                <h4>Formação acadêmica</h4>
+                <label class="filter-item"><span>Doutorado</span> <input type="checkbox"></label>
+                <label class="filter-item"><span>Mestrado</span> <input type="checkbox"></label>
+                <label class="filter-item"><span>Especialização</span> <input type="checkbox"></label>
+                <label class="filter-item"><span>Pós-Graduação</span> <input type="checkbox"></label>
+                <button class="filter-more">Ver Mais <i class="fas fa-chevron-down"></i></button>
+            </div>
+
+            <div class="filter-group">
+                <h4>Honorários (Consulta)</h4>
+                <label class="filter-item"><span>R$ 150 - 299</span> <input type="checkbox"></label>
+                <label class="filter-item"><span>R$ 300 - 499</span> <input type="checkbox"></label>
+                <label class="filter-item"><span>R$ 500 - 800</span> <input type="checkbox"></label>
+                <label class="filter-item"><span>Acima de R$ 800</span> <input type="checkbox"></label>
+            </div>
+            
+            <div class="filter-group">
+                <h4>Idiomas</h4>
+                <label class="filter-item"><span>Inglês</span> <input type="checkbox"></label>
+                <label class="filter-item"><span>Espanhol</span> <input type="checkbox"></label>
+                <label class="filter-item"><span>Francês</span> <input type="checkbox"></label>
+            </div>
+        </div>
+        <div class="sidebar-footer">
+            <button class="btn-clear">Limpar</button>
+            <button class="btn-apply">Aplicar filtros</button>
+        </div>
+    </div>
+
+    <!-- Top Header -->
+    <header class="top-header">
+        <div class="logo"><i class="fas fa-balance-scale"></i> Consullex</div>
+        <div class="header-actions">
+            <button class="btn-outline">Para Empresas</button>
+            <button class="btn-solid">Entrar</button>
+        </div>
+    </header>
+
+    <!-- Search Section (Matches Zenklub's Purple Banner Structure) -->
+    <section class="search-section">
+        <div class="search-bar-container">
+            <div class="search-input-group">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Procure por nome, especialidade, área de atuação...">
+            </div>
+            <div class="search-dropdown">
+                <select>
+                    <option>Área de Atuação</option>
+                    <option>Direito Societário</option>
+                    <option>Direito Tributário</option>
+                    <option>Propriedade Intelectual</option>
+                </select>
+                <i class="fas fa-chevron-down" style="margin-left:8px; font-size:12px; color:#64748b;"></i>
+            </div>
+            <div class="search-dropdown">
+                <select>
+                    <option>Tipo de especialista</option>
+                    <option>Advogado Consultivo</option>
+                    <option>Advogado Contencioso</option>
+                    <option>Parecerista</option>
+                </select>
+                <i class="fas fa-chevron-down" style="margin-left:8px; font-size:12px; color:#64748b;"></i>
+            </div>
+            <button class="search-filter-btn" id="openSidebar">
+                Mais filtros <i class="fas fa-sliders-h" style="font-size:16px;"></i>
+            </button>
+        </div>
+
+        <div class="quick-filters">
+            <span>Especialistas com foco em:</span>
+            <button class="quick-filter-btn">Atendimento PJ <i class="fas fa-chevron-down" style="font-size:10px;"></i></button>
+            <button class="quick-filter-btn">Due Diligence <i class="fas fa-chevron-down" style="font-size:10px;"></i></button>
+            <button class="quick-filter-btn">Inglês Fluente <i class="fas fa-chevron-down" style="font-size:10px;"></i></button>
+            <span style="margin-left: auto; cursor: pointer; display: flex; align-items: center; gap: 8px;"><i class="far fa-heart" style="font-size: 16px;"></i> Meus favoritos</span>
+        </div>
+
+        <div class="search-meta">
+            <div class="meta-left">
+                <span>Ordenar por:</span>
+                <select style="background:transparent; color:white; border:none; font-weight:600; outline:none; cursor:pointer; font-size: 14px;">
+                    <option style="color:black;">Mais relevantes</option>
+                    <option style="color:black;">Menor valor</option>
+                    <option style="color:black;">Maior avaliação</option>
+                </select>
+            </div>
+            <div class="meta-right">
+                <span>Fuso horário: Sao Paulo</span>
+                <div class="toggle-switch">
+                    <span>Disponível agora</span>
+                    <div class="toggle-bg"><div class="toggle-knob"></div></div>
+                </div>
+                <div class="view-toggles">
+                    <button class="view-btn active" id="btnGrid"><i class="fas fa-th-large"></i></button>
+                    <button class="view-btn" id="btnList"><i class="fas fa-list"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="results-count">Encontramos 1.635 especialistas em</div>
+        
+        <div class="cards-container grid-view" id="cardContainer">
+            <!-- Card 1 -->
+            <div class="card-wrapper">
+                <div class="card">
+                    <div class="card-header">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="Foto" class="card-photo">
+                        <div class="card-info">
+                            <h3>Dr. Pedro Hayden <button class="fav-btn"><i class="far fa-heart"></i></button></h3>
+                            <p class="role">Direito Societário</p>
+                            <p class="creden">OAB/SP 123.456 • 12 anos de experiência</p>
+                            <span class="badge">Recente na Consullex ✨</span>
+                            <div>
+                                <button class="video-btn"><i class="fas fa-play"></i> Meu vídeo de apresentação</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tags">
+                        <span class="tag">M&A (Fusões e Aquisições)</span>
+                        <span class="tag">Contratos</span>
+                        <span class="tag">Due Diligence</span>
+                    </div>
+                    <p class="bio">Advogado especialista em Direito Societário pela FGV. Atuo na estruturação de operações de M&A, elaboração de acordos de acionistas e governança corporativa focada em empresas familiares e startups em rodadas de investimento.</p>
+                    <div class="stats">
+                        <span><i class="fas fa-star"></i> 5 (5 comentários)</span>
+                        <span><i class="fas fa-users"></i> 62 atendimentos</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="duration">Sessão 50 min</span>
+                        <span class="price">R$ 350</span>
+                    </div>
+                </div>
+                <!-- Calendar (List View Only) -->
+                <div class="calendar-section">
+                    <div class="cal-header">
+                        <button class="cal-nav"><i class="fas fa-chevron-left"></i></button>
+                        <div class="cal-days">
+                            <div class="cal-day"><span>Sex</span><strong>24 JUL</strong></div>
+                            <div class="cal-day"><span>Sáb</span><strong>25 JUL</strong></div>
+                            <div class="cal-day"><span>Dom</span><strong>26 JUL</strong></div>
+                            <div class="cal-day"><span>Seg</span><strong>27 JUL</strong></div>
+                        </div>
+                        <button class="cal-nav"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="cal-slots">
+                        <div class="slot-col"><div class="slot empty">-</div><div class="slot empty">-</div><div class="slot empty">-</div></div>
+                        <div class="slot-col"><div class="slot">08:00</div><div class="slot empty">-</div><div class="slot empty">-</div></div>
+                        <div class="slot-col"><div class="slot empty">-</div><div class="slot empty">-</div><div class="slot empty">-</div></div>
+                        <div class="slot-col"><div class="slot empty">-</div><div class="slot empty">-</div><div class="slot">08:00</div></div>
+                    </div>
+                    <div class="cal-footer">
+                        <span style="font-size:14px; color:#64748b;">Selecione uma data</span>
+                        <button class="btn-agendar">Agendar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card-wrapper">
+                <div class="card">
+                    <div class="card-header">
+                        <img src="https://i.pravatar.cc/150?img=5" alt="Foto" class="card-photo">
+                        <div class="card-info">
+                            <h3>Dra. Juliana Meirin... <button class="fav-btn"><i class="far fa-heart"></i></button></h3>
+                            <p class="role">Direito Digital e LGPD</p>
+                            <p class="creden">OAB/RJ 98.765 • 8 anos de experiência</p>
+                            <span class="badge">Recente na Consullex ✨</span>
+                            <div>
+                                <button class="video-btn"><i class="fas fa-play"></i> Meu vídeo de apresentação</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tags">
+                        <span class="tag">Adequação LGPD</span>
+                        <span class="tag">Contratos de TI</span>
+                        <span class="tag">Compliance</span>
+                    </div>
+                    <p class="bio">Certificada pelo IAPP (CIPP/E). Meu trabalho é focado em adequação de empresas à Lei Geral de Proteção de Dados, revisão de políticas de privacidade, termos de uso e resposta rápida a incidentes de segurança cibernética.</p>
+                    <div class="stats">
+                        <span><i class="fas fa-star"></i> 5 (3 comentários)</span>
+                        <span><i class="fas fa-users"></i> 12 atendimentos</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="duration">Sessão 50 min</span>
+                        <span class="price">R$ 280</span>
+                    </div>
+                </div>
+                <!-- Calendar (List View Only) -->
+                <div class="calendar-section">
+                    <div class="cal-header">
+                        <button class="cal-nav"><i class="fas fa-chevron-left"></i></button>
+                        <div class="cal-days">
+                            <div class="cal-day"><span>Sex</span><strong>24 JUL</strong></div>
+                            <div class="cal-day"><span>Sáb</span><strong>25 JUL</strong></div>
+                            <div class="cal-day"><span>Dom</span><strong>26 JUL</strong></div>
+                            <div class="cal-day"><span>Seg</span><strong>27 JUL</strong></div>
+                        </div>
+                        <button class="cal-nav"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="cal-slots">
+                        <div class="slot-col"><div class="slot empty">-</div><div class="slot empty">-</div><div class="slot empty">-</div><div class="slot empty">-</div></div>
+                        <div class="slot-col"><div class="slot empty">-</div><div class="slot empty">-</div><div class="slot empty">-</div><div class="slot empty">-</div></div>
+                        <div class="slot-col"><div class="slot empty">-</div><div class="slot empty">-</div><div class="slot empty">-</div><div class="slot empty">-</div></div>
+                        <div class="slot-col"><div class="slot">10:00</div><div class="slot">10:30</div><div class="slot">11:00</div><div class="slot">14:00</div></div>
+                    </div>
+                    <div class="cal-footer">
+                        <span style="font-size:14px; color:#64748b;">Selecione uma data</span>
+                        <button class="btn-agendar">Agendar</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Card 3 -->
+            <div class="card-wrapper">
+                <div class="card">
+                    <div class="card-header">
+                        <img src="https://i.pravatar.cc/150?img=33" alt="Foto" class="card-photo">
+                        <div class="card-info">
+                            <h3>Dr. Leandro Quin... <button class="fav-btn"><i class="far fa-heart"></i></button></h3>
+                            <p class="role">Direito Tributário</p>
+                            <p class="creden">OAB/MG 112.334 • 15 anos de experiência</p>
+                            <div>
+                                <button class="video-btn"><i class="fas fa-play"></i> Meu vídeo de apresentação</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tags">
+                        <span class="tag">Planejamento Tributário</span>
+                        <span class="tag">Defesa Fiscal</span>
+                    </div>
+                    <p class="bio">Mestre em Direito Tributário. Auxilio empresas na redução legal da carga tributária e atuo no contencioso administrativo e judicial contra autuações fiscais, garantindo a conformidade e a segurança do patrimônio corporativo.</p>
+                    <div class="stats">
+                        <span><i class="fas fa-star"></i> 5.0 (45 comentários)</span>
+                        <span><i class="fas fa-users"></i> 320 atendimentos</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="duration">Sessão 60 min</span>
+                        <span class="price">R$ 500</span>
+                    </div>
+                </div>
+                <!-- Calendar (List View Only) -->
+                <div class="calendar-section">
+                    <div class="cal-header">
+                        <button class="cal-nav"><i class="fas fa-chevron-left"></i></button>
+                        <div class="cal-days">
+                            <div class="cal-day"><span>Sex</span><strong>24 JUL</strong></div>
+                            <div class="cal-day"><span>Sáb</span><strong>25 JUL</strong></div>
+                            <div class="cal-day"><span>Dom</span><strong>26 JUL</strong></div>
+                            <div class="cal-day"><span>Seg</span><strong>27 JUL</strong></div>
+                        </div>
+                        <button class="cal-nav"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="cal-slots">
+                        <div class="slot-col"><div class="slot">14:00</div><div class="slot">16:00</div><div class="slot empty">-</div></div>
+                        <div class="slot-col"><div class="slot empty">-</div><div class="slot empty">-</div><div class="slot empty">-</div></div>
+                        <div class="slot-col"><div class="slot empty">-</div><div class="slot empty">-</div><div class="slot empty">-</div></div>
+                        <div class="slot-col"><div class="slot">10:00</div><div class="slot">15:30</div><div class="slot">17:00</div></div>
+                    </div>
+                    <div class="cal-footer">
+                        <span style="font-size:14px; color:#64748b;">Selecione uma data</span>
+                        <button class="btn-agendar">Agendar</button>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </main>
+
+    <script>
+        // Grid/List View Toggle Logic
+        const btnGrid = document.getElementById('btnGrid');
+        const btnList = document.getElementById('btnList');
+        const cardContainer = document.getElementById('cardContainer');
+
+        btnGrid.addEventListener('click', () => {
+            btnGrid.classList.add('active');
+            btnList.classList.remove('active');
+            cardContainer.classList.remove('list-view');
+            cardContainer.classList.add('grid-view');
+        });
+
+        btnList.addEventListener('click', () => {
+            btnList.classList.add('active');
+            btnGrid.classList.remove('active');
+            cardContainer.classList.remove('grid-view');
+            cardContainer.classList.add('list-view');
+        });
+
+        // Toggle Switch Logic (Disponível Agora)
+        const toggleSwitch = document.querySelector('.toggle-bg');
+        const toggleKnob = document.querySelector('.toggle-knob');
+        let isToggled = false;
+        toggleSwitch.addEventListener('click', () => {
+            isToggled = !isToggled;
+            if (isToggled) {
+                toggleSwitch.style.background = 'var(--success)';
+                toggleKnob.style.left = '22px';
+            } else {
+                toggleSwitch.style.background = 'rgba(255,255,255,0.3)';
+                toggleKnob.style.left = '3px';
+            }
+        });
+
+        // Sidebar logic
+        const openSidebar = document.getElementById('openSidebar');
+        const closeSidebar = document.getElementById('closeSidebar');
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('overlay');
+
+        function toggleSidebar() {
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('show');
+            document.body.style.overflow = sidebar.classList.contains('open') ? 'hidden' : 'auto';
+        }
+
+        openSidebar.addEventListener('click', toggleSidebar);
+        closeSidebar.addEventListener('click', toggleSidebar);
+        overlay.addEventListener('click', toggleSidebar);
+        
+        // Slot Selection logic (Enables 'Agendar' button)
+        const slots = document.querySelectorAll('.slot:not(.empty)');
+        slots.forEach(slot => {
+            slot.addEventListener('click', function() {
+                const parentCal = this.closest('.calendar-section');
+                
+                // Remove active styling from all slots in this calendar
+                parentCal.querySelectorAll('.slot').forEach(s => {
+                    s.style.background = 'var(--white)';
+                    s.style.color = 'var(--text-dark)';
+                });
+                
+                // Add active styling to clicked slot
+                this.style.background = 'var(--primary)';
+                this.style.color = 'var(--white)';
+                
+                // Enable button
+                const btn = parentCal.querySelector('.btn-agendar');
+                btn.style.background = 'var(--success)';
+                btn.style.cursor = 'pointer';
+            });
+        });
+    </script>
+</body>
+</html>

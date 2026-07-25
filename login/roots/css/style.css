@@ -1,0 +1,159 @@
+/* =========================================================================
+   PÁGINA DE BUSCA (DISCOVERY)
+   ========================================================================= */
+.search-page { background-color: #f1f5f9; }
+
+.search-header {
+    background: var(--primary-dark);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.search-header .logo { font-size: 1.5rem; font-weight: bold; color: var(--accent-gold); }
+
+/* Barra superior de Filtros */
+.filter-bar {
+    background: var(--primary-main);
+    padding: 20px 5%;
+    color: white;
+}
+
+.filter-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.search-input, .filter-select {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-family: 'Inter', sans-serif;
+    outline: none;
+}
+
+.search-input { flex-grow: 1; }
+.filter-select { background: white; color: var(--primary-dark); cursor: pointer; }
+
+.btn-more-filters {
+    background: white;
+    color: var(--primary-dark);
+    border: 1px solid var(--border-color);
+    padding: 0 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.view-toggle {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+}
+
+.view-toggle button {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.view-toggle button.active { background: rgba(255,255,255,0.2); border-color: white; }
+
+/* Grid de Resultados e Cartões */
+.results-container {
+    padding: 40px 5%;
+    display: grid;
+    gap: 25px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Estado: GRID (3 por linha) */
+.results-container.view-grid {
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+}
+
+/* Estado: LISTA (1 por linha, expandido com agenda) */
+.results-container.view-list {
+    grid-template-columns: 1fr;
+}
+
+.adv-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    display: flex;
+    gap: 30px;
+    transition: all 0.3s ease;
+}
+
+.results-container.view-grid .adv-card {
+    flex-direction: column; /* Em grid, fica empilhado */
+}
+
+/* Área de Infos do Advogado */
+.adv-info { flex: 1; }
+.adv-header { display: flex; gap: 15px; margin-bottom: 15px; }
+.adv-photo { width: 70px; height: 70px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent-gold); }
+.adv-name { font-size: 1.2rem; color: var(--primary-dark); margin-bottom: 4px; }
+.adv-oab { font-size: 0.85rem; color: var(--text-muted); }
+.adv-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px; }
+.tag { background: #e2e8f0; color: var(--text-dark); padding: 4px 10px; border-radius: 20px; font-size: 0.8rem; }
+.adv-bio { font-size: 0.95rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 20px; }
+.adv-footer { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: 15px; font-weight: 600; }
+
+/* Área do Calendário (Inspirado no Zenklub) */
+.adv-calendar {
+    width: 350px;
+    background: #f8fafc;
+    border-radius: 8px;
+    padding: 15px;
+    border: 1px solid var(--border-color);
+}
+
+/* Oculta o calendário se estiver na visualização Grid */
+.results-container.view-grid .adv-calendar { display: none; }
+
+.cal-days { display: flex; gap: 10px; margin-bottom: 15px; overflow-x: auto; }
+.cal-day { flex: 1; text-align: center; background: white; border: 1px solid #cbd5e1; border-radius: 6px; padding: 10px 5px; cursor: pointer; }
+.cal-day.active { border-color: var(--primary-main); font-weight: bold; color: var(--primary-main); }
+.cal-day span { display: block; font-size: 0.75rem; color: var(--text-muted); }
+
+.cal-slots { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.slot-btn { background: white; border: 1px solid var(--primary-main); color: var(--primary-main); padding: 8px; border-radius: 4px; cursor: pointer; transition: 0.2s; }
+.slot-btn:hover { background: var(--primary-main); color: white; }
+
+/* =========================================================================
+   ABA LATERAL (MAIS FILTROS)
+   ========================================================================= */
+.sidebar-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5); z-index: 2000;
+    opacity: 0; pointer-events: none; transition: 0.3s;
+}
+.sidebar-overlay.active { opacity: 1; pointer-events: auto; }
+
+.sidebar-content {
+    position: absolute; top: 0; right: -400px;
+    width: 100%; max-width: 380px; height: 100%;
+    background: white; transition: 0.3s ease-out;
+    display: flex; flex-direction: column;
+}
+.sidebar-overlay.active .sidebar-content { right: 0; }
+
+.sidebar-header { padding: 20px; border-bottom: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: center; }
+.close-sidebar { background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--text-muted); }
+.sidebar-body { padding: 20px; overflow-y: auto; flex-grow: 1; }
+.filter-group { margin-bottom: 25px; }
+.filter-group h4 { margin-bottom: 10px; color: var(--primary-dark); font-size: 1rem; }
+.filter-group label { display: block; margin-bottom: 8px; color: var(--text-dark); cursor: pointer; }
+.sidebar-footer { padding: 20px; border-top: 1px solid var(--border-color); display: flex; gap: 10px; }
+.sidebar-footer button { flex: 1; padding: 12px; border-radius: 6px; cursor: pointer; }
