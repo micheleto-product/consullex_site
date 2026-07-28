@@ -1,134 +1,72 @@
-document.addEventListener("DOMContentLoaded", () => {
-    
-    /* =========================================================================
-       LÓGICA DA PÁGINA DE BUSCA (DISCOVERY)
-       ========================================================================= */
-    const containerBusca = document.getElementById('advogadosContainer');
+// Grid/List View Toggle Logic
+const btnGrid = document.getElementById('btnGrid');
+const btnList = document.getElementById('btnList');
+const cardContainer = document.getElementById('cardContainer');
 
-    if (containerBusca) {
-        // Banco de Dados Simulado dos Advogados (Seguindo OAB)
-        const advogadosBusca = [
-            {
-                foto: "https://i.pravatar.cc/150?img=68",
-                nome: "Dra. Mariana Albuquerque",
-                oab: "OAB/SP 234.567",
-                especialidade: "Direito Digital e Compliance",
-                bio: "Atuo há 8 anos na adequação de empresas à LGPD e estruturação de programas de integridade. Foco em soluções jurídicas preventivas para startups e corporações de tecnologia.",
-                tags: ["LGPD", "Contratos TI", "Compliance"],
-                preco: "R$ 350",
-                tempo: "Sessão 50 min",
-                horarios: ["09:00", "10:30", "14:00", "16:00"]
-            },
-            {
-                foto: "https://i.pravatar.cc/150?img=11",
-                nome: "Dr. Carlos Mendes",
-                oab: "OAB/RJ 112.443",
-                especialidade: "Direito do Trabalho Empresarial",
-                bio: "Especialista em defesas trabalhistas e auditoria preventiva. Meu objetivo é mitigar riscos operacionais, garantindo que o RH da sua empresa opere com total segurança jurídica.",
-                tags: ["Defesa Trabalhista", "Auditoria", "PJ"],
-                preco: "R$ 400",
-                tempo: "Sessão 60 min",
-                horarios: ["11:00", "15:00", "17:30"]
-            },
-            {
-                foto: "https://i.pravatar.cc/150?img=5",
-                nome: "Dra. Juliana Meireles",
-                oab: "OAB/MG 98.765",
-                especialidade: "Direito de Família e Sucessões",
-                bio: "Atuação pautada na ética e na mediação de conflitos. Especialista em divórcios, partilha de bens e planejamento sucessório patrimonial.",
-                tags: ["Sucessões", "Divórcio", "Mediação"],
-                preco: "R$ 250",
-                tempo: "Sessão 50 min",
-                horarios: ["08:00", "09:30", "13:00"]
-            }
-        ];
+btnGrid.addEventListener('click', () => {
+    btnGrid.classList.add('active');
+    btnList.classList.remove('active');
+    cardContainer.classList.remove('list-view');
+    cardContainer.classList.add('grid-view');
+});
 
-        // Função para renderizar os cartões
-        function renderCards() {
-            containerBusca.innerHTML = ''; // Limpa o container
-            
-            advogadosBusca.forEach(adv => {
-                // Monta as tags
-                const tagsHTML = adv.tags.map(tag => `<span class="tag">${tag}</span>`).join('');
-                
-                // Monta os horários do calendário
-                const slotsHTML = adv.horarios.map(hora => `<button class="slot-btn">${hora}</button>`).join('');
+btnList.addEventListener('click', () => {
+    btnList.classList.add('active');
+    btnGrid.classList.remove('active');
+    cardContainer.classList.remove('grid-view');
+    cardContainer.classList.add('list-view');
+});
 
-                const cardHTML = `
-                    <div class="adv-card">
-                        <!-- Info do Advogado -->
-                        <div class="adv-info">
-                            <div class="adv-header">
-                                <img src="${adv.foto}" alt="${adv.nome}" class="adv-photo">
-                                <div>
-                                    <h3 class="adv-name">${adv.nome}</h3>
-                                    <span class="adv-oab">${adv.especialidade} • ${adv.oab}</span>
-                                </div>
-                            </div>
-                            <div class="adv-tags">${tagsHTML}</div>
-                            <p class="adv-bio">${adv.bio}</p>
-                            <div class="adv-footer">
-                                <span style="color: var(--text-muted); font-weight: normal;">${adv.tempo}</span>
-                                <span style="color: #16a34a;">${adv.preco}</span>
-                            </div>
-                        </div>
-
-                        <!-- Calendário / Agenda -->
-                        <div class="adv-calendar">
-                            <div style="margin-bottom: 10px; font-weight: 600; color: var(--primary-dark);">Agenda disponível</div>
-                            <div class="cal-days">
-                                <div class="cal-day active">Seg<span>24 Jul</span></div>
-                                <div class="cal-day">Ter<span>25 Jul</span></div>
-                                <div class="cal-day">Qua<span>26 Jul</span></div>
-                            </div>
-                            <div class="cal-slots">
-                                ${slotsHTML}
-                            </div>
-                        </div>
-                    </div>
-                `;
-                containerBusca.innerHTML += cardHTML;
-            });
-        }
-
-        renderCards(); // Executa ao carregar a página
-
-        // Lógica dos Botões de Visualização (Grid vs Lista)
-        const btnViewList = document.getElementById('btnViewList');
-        const btnViewGrid = document.getElementById('btnViewGrid');
-
-        btnViewList.addEventListener('click', () => {
-            containerBusca.classList.remove('view-grid');
-            containerBusca.classList.add('view-list');
-            btnViewList.classList.add('active');
-            btnViewGrid.classList.remove('active');
-        });
-
-        btnViewGrid.addEventListener('click', () => {
-            containerBusca.classList.remove('view-list');
-            containerBusca.classList.add('view-grid');
-            btnViewGrid.classList.add('active');
-            btnViewList.classList.remove('active');
-        });
-
-        // Lógica da Aba Lateral (Mais Filtros)
-        const btnOpenFilters = document.getElementById('btnOpenFilters');
-        const btnCloseFilters = document.getElementById('btnCloseFilters');
-        const sidebarFilters = document.getElementById('sidebarFilters');
-
-        btnOpenFilters.addEventListener('click', () => {
-            sidebarFilters.classList.add('active');
-        });
-
-        btnCloseFilters.addEventListener('click', () => {
-            sidebarFilters.classList.remove('active');
-        });
-
-        // Fechar aba clicando fora dela
-        sidebarFilters.addEventListener('click', (e) => {
-            if (e.target === sidebarFilters) {
-                sidebarFilters.classList.remove('active');
-            }
-        });
+// Toggle Switch Logic (Disponível Agora)
+const toggleSwitch = document.querySelector('.toggle-bg');
+const toggleKnob = document.querySelector('.toggle-knob');
+let isToggled = false;
+toggleSwitch.addEventListener('click', () => {
+    isToggled = !isToggled;
+    if (isToggled) {
+        toggleSwitch.style.background = 'var(--success)';
+        toggleKnob.style.left = '22px';
+    } else {
+        toggleSwitch.style.background = 'rgba(255,255,255,0.3)';
+        toggleKnob.style.left = '3px';
     }
+});
+
+// Sidebar logic
+const openSidebar = document.getElementById('openSidebar');
+const closeSidebar = document.getElementById('closeSidebar');
+const sidebar = document.getElementById('sidebar');
+const overlay = document.getElementById('overlay');
+
+function toggleSidebar() {
+    sidebar.classList.toggle('open');
+    overlay.classList.toggle('show');
+    document.body.style.overflow = sidebar.classList.contains('open') ? 'hidden' : 'auto';
+}
+
+openSidebar.addEventListener('click', toggleSidebar);
+closeSidebar.addEventListener('click', toggleSidebar);
+overlay.addEventListener('click', toggleSidebar);
+
+// Slot Selection logic (Enables 'Agendar' button)
+const slots = document.querySelectorAll('.slot:not(.empty)');
+slots.forEach(slot => {
+    slot.addEventListener('click', function() {
+        const parentCal = this.closest('.calendar-section');
+        
+        // Remove active styling from all slots in this calendar
+        parentCal.querySelectorAll('.slot').forEach(s => {
+            s.style.background = 'var(--white)';
+            s.style.color = 'var(--text-dark)';
+        });
+        
+        // Add active styling to clicked slot
+        this.style.background = 'var(--primary)';
+        this.style.color = 'var(--white)';
+        
+        // Enable button
+        const btn = parentCal.querySelector('.btn-agendar');
+        btn.style.background = 'var(--success)';
+        btn.style.cursor = 'pointer';
+    });
 });

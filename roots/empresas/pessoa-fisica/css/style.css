@@ -1,0 +1,407 @@
+/* Reset e Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #1e293b;
+    line-height: 1.5;
+}
+
+.pf-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Botões */
+.pf-btn-primary, .pf-btn-secondary, .pf-btn-outline {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.pf-btn-primary {
+    background-color: #1e293b;
+    color: #ffffff;
+}
+
+.pf-btn-primary:hover {
+    background-color: #0f172a;
+}
+
+.pf-btn-secondary {
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+.pf-btn-secondary:hover {
+    background-color: #e2e8f0;
+}
+
+.pf-btn-outline {
+    border: 1px solid #cbd5e1;
+    color: #1e293b;
+    background: transparent;
+}
+
+.pf-btn-outline:hover {
+    border-color: #1e293b;
+}
+
+/* Header */
+.pf-header {
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    background: #ffffff;
+    z-index: 100;
+}
+
+.pf-header-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+}
+
+.pf-logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1e293b;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+
+.pf-nav {
+    display: flex;
+    gap: 30px;
+}
+
+.pf-nav a {
+    text-decoration: none;
+    color: #64748b;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.pf-nav a:hover, .pf-nav a.active {
+    color: #1e293b;
+}
+
+.pf-header-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/* Hero Section */
+.pf-hero {
+    padding: 90px 0;
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.pf-hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.pf-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    background-color: #e2e8f0;
+    color: #1e293b;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.pf-hero-content h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 20px;
+    line-height: 1.15;
+}
+
+.pf-hero-content p {
+    font-size: 1.1rem;
+    color: #475569;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.pf-hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.pf-hero-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.pf-hero-mockup {
+    width: 100%;
+    max-width: 480px;
+    height: 320px;
+    background: linear-gradient(135deg, #cbd5e1 0%, #94a3b8 100%);
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.pf-floating-card {
+    position: absolute;
+    top: -20px;
+    left: 20px;
+    background: #ffffff;
+    padding: 12px 18px;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.pf-dot {
+    width: 10px;
+    height: 10px;
+    background-color: #10b981;
+    border-radius: 50%;
+}
+
+.pf-floating-card strong {
+    display: block;
+    font-size: 0.85rem;
+    color: #1e293b;
+}
+
+.pf-floating-card small {
+    font-size: 0.75rem;
+    color: #64748b;
+}
+
+/* Métricas */
+.pf-metrics {
+    background-color: #1e293b;
+    color: #ffffff;
+    padding: 50px 0;
+}
+
+.pf-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+.pf-metric-item h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #38bdf8;
+}
+
+.pf-metric-item p {
+    color: #94a3b8;
+    font-size: 0.95rem;
+}
+
+/* Serviços */
+.pf-services {
+    padding: 90px 0;
+    background-color: #ffffff;
+}
+
+.pf-section-title {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 60px;
+}
+
+.pf-section-title h2 {
+    font-size: 2.25rem;
+    color: #1e293b;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.pf-section-title p {
+    color: #64748b;
+    font-size: 1.05rem;
+}
+
+.pf-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.pf-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 35px 25px;
+    transition: all 0.3s ease;
+}
+
+.pf-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 20px -5px rgba(30, 41, 59, 0.08);
+    border-color: #cbd5e1;
+}
+
+.pf-card .pf-icon {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.pf-card h3 {
+    font-size: 1.15rem;
+    color: #1e293b;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.pf-card p {
+    color: #64748b;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Como Funciona / Passos */
+.pf-steps {
+    padding: 90px 0;
+    background-color: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.pf-steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.pf-step-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 40px 30px;
+    position: relative;
+}
+
+.pf-step-number {
+    display: inline-block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.pf-step-card h3 {
+    font-size: 1.2rem;
+    color: #1e293b;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.pf-step-card p {
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+/* Depoimentos */
+.pf-testimonials {
+    padding: 90px 0;
+    background-color: #ffffff;
+}
+
+.pf-testimonial-card {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    padding: 50px;
+    text-align: center;
+}
+
+.pf-testimonial-card p {
+    font-size: 1.2rem;
+    color: #334155;
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.pf-testimonial-author strong {
+    display: block;
+    color: #1e293b;
+    font-size: 1rem;
+}
+
+.pf-testimonial-author span {
+    color: #64748b;
+    font-size: 0.85rem;
+}
+
+/* Footer */
+.pf-footer {
+    background-color: #1e293b;
+    color: #94a3b8;
+    padding: 60px 0 30px;
+}
+
+.pf-footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.pf-footer-col h4 {
+    color: #ffffff;
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+.pf-footer-col a, .pf-footer-col p {
+    display: block;
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.pf-footer-col a:hover {
+    color: #ffffff;
+}
+
+.pf-footer-bottom {
+    border-top: 1px solid #334155;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 0.85rem;
+}
