@@ -29,6 +29,9 @@
 - [Notificação extrajudicial](https://micheleto-product.github.io/consullex_site/artigos/notificacao-extrajudicial.html)
 - [Contrato de locação comercial](https://micheleto-product.github.io/consullex_site/artigos/contrato-de-locacao-comercial.html)
 
+- [Contrato de confidencialidade (NDA)](https://micheleto-product.github.io/consullex_site/artigos/contrato-de-confidencialidade-nda.html)
+- [Termos de uso de site e aplicativo](https://micheleto-product.github.io/consullex_site/artigos/termos-de-uso-site-e-aplicativo.html)
+
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
 - [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)
