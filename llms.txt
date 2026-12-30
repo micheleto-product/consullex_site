@@ -23,6 +23,9 @@
 - [Distrato contratual](https://micheleto-product.github.io/consullex_site/artigos/distrato-contratual.html)
 - [Sócio minoritário: direitos](https://micheleto-product.github.io/consullex_site/artigos/socio-minoritario-direitos.html)
 
+- [Contrato de prestação de serviços](https://micheleto-product.github.io/consullex_site/artigos/contrato-de-prestacao-de-servicos.html)
+- [Proteção de dados em contrato com fornecedor](https://micheleto-product.github.io/consullex_site/artigos/protecao-de-dados-contrato-com-fornecedor.html)
+
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
 - [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)

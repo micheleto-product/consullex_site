@@ -1,6 +1,6 @@
 /* Consullex PWA service worker */
-const CACHE = "consullex-v5";
-const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-maskable.svg", "./css/style.css", "./css/pwa.css", "./js/pwa.js", "./css/artigos.css", "./artigos/", "./artigos/compliance-preventivo.html", "./artigos/lgpd-pequenas-empresas.html", "./artigos/passivo-trabalhista-home-office.html", "./artigos/revisao-de-contratos-comerciais.html", "./artigos/acordo-de-socios.html", "./artigos/registro-de-marca.html", "./para-empresas.html", "./para-voce.html", "./para-especialistas.html", "./artigos/cobranca-e-inadimplencia.html", "./artigos/clt-ou-pj.html", "./artigos/distrato-contratual.html", "./artigos/socio-minoritario-direitos.html", "./404.html", "./privacidade.html", "./termos.html"];
+const CACHE = "consullex-v6";
+const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-maskable.svg", "./css/style.css", "./css/pwa.css", "./js/pwa.js", "./css/artigos.css", "./artigos/", "./artigos/compliance-preventivo.html", "./artigos/lgpd-pequenas-empresas.html", "./artigos/passivo-trabalhista-home-office.html", "./artigos/revisao-de-contratos-comerciais.html", "./artigos/acordo-de-socios.html", "./artigos/registro-de-marca.html", "./para-empresas.html", "./para-voce.html", "./para-especialistas.html", "./artigos/cobranca-e-inadimplencia.html", "./artigos/clt-ou-pj.html", "./artigos/distrato-contratual.html", "./artigos/socio-minoritario-direitos.html", "./artigos/contrato-de-prestacao-de-servicos.html", "./artigos/protecao-de-dados-contrato-com-fornecedor.html", "./404.html", "./privacidade.html", "./termos.html"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
