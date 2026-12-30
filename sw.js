@@ -1,6 +1,6 @@
 /* Consullex PWA service worker */
-const CACHE = "consullex-v3";
-const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-maskable.svg", "./css/style.css", "./css/pwa.css", "./js/pwa.js", "./css/artigos.css", "./artigos/", "./artigos/compliance-preventivo.html", "./artigos/lgpd-pequenas-empresas.html", "./artigos/passivo-trabalhista-home-office.html", "./artigos/revisao-de-contratos-comerciais.html", "./artigos/acordo-de-socios.html", "./artigos/registro-de-marca.html", "./privacidade.html", "./termos.html"];
+const CACHE = "consullex-v4";
+const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-maskable.svg", "./css/style.css", "./css/pwa.css", "./js/pwa.js", "./css/artigos.css", "./artigos/", "./artigos/compliance-preventivo.html", "./artigos/lgpd-pequenas-empresas.html", "./artigos/passivo-trabalhista-home-office.html", "./artigos/revisao-de-contratos-comerciais.html", "./artigos/acordo-de-socios.html", "./artigos/registro-de-marca.html", "./para-empresas.html", "./para-voce.html", "./para-especialistas.html", "./artigos/cobranca-e-inadimplencia.html", "./artigos/clt-ou-pj.html", "./privacidade.html", "./termos.html"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

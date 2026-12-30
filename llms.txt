@@ -4,6 +4,9 @@
 
 ## Páginas principais
 - [Página inicial](https://micheleto-product.github.io/consullex_site/): proposta, como funciona e baixar o aplicativo.
+- [Para empresas](https://micheleto-product.github.io/consullex_site/para-empresas.html)
+- [Para você](https://micheleto-product.github.io/consullex_site/para-voce.html)
+- [Para especialistas](https://micheleto-product.github.io/consullex_site/para-especialistas.html)
 - [Artigos e guias](https://micheleto-product.github.io/consullex_site/artigos/): todos os guias gratuitos.
 
 ## Guias
@@ -13,6 +16,9 @@
 - [Revisão de contratos comerciais](https://micheleto-product.github.io/consullex_site/artigos/revisao-de-contratos-comerciais.html)
 - [Acordo de sócios](https://micheleto-product.github.io/consullex_site/artigos/acordo-de-socios.html)
 - [Registro de marca](https://micheleto-product.github.io/consullex_site/artigos/registro-de-marca.html)
+
+- [Cobrança e inadimplência](https://micheleto-product.github.io/consullex_site/artigos/cobranca-e-inadimplencia.html)
+- [CLT ou PJ](https://micheleto-product.github.io/consullex_site/artigos/clt-ou-pj.html)
 
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
