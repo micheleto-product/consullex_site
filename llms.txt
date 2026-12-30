@@ -20,6 +20,9 @@
 - [Cobrança e inadimplência](https://micheleto-product.github.io/consullex_site/artigos/cobranca-e-inadimplencia.html)
 - [CLT ou PJ](https://micheleto-product.github.io/consullex_site/artigos/clt-ou-pj.html)
 
+- [Distrato contratual](https://micheleto-product.github.io/consullex_site/artigos/distrato-contratual.html)
+- [Sócio minoritário: direitos](https://micheleto-product.github.io/consullex_site/artigos/socio-minoritario-direitos.html)
+
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
 - [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)
