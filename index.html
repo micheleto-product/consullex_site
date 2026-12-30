@@ -1,12 +1,32 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Consullex | Segurança Jurídica Inteligente</title>
+    <title>Consullex | Segurança Jurídica Inteligente para Empresas e Pessoas</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/pwa.css">
     <meta name="description" content="Consullex: segurança jurídica inteligente para pessoas e empresas. Baixe o aplicativo gratuito e agende consultorias com especialistas.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://micheleto-product.github.io/consullex_site/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Consullex">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Consullex | Segurança Jurídica Inteligente">
+    <meta property="og:description" content="Organize contratos, LGPD e riscos trabalhistas e agende consultorias com especialistas. Baixe o aplicativo gratuito.">
+    <meta property="og:url" content="https://micheleto-product.github.io/consullex_site/">
+    <meta property="og:image" content="https://micheleto-product.github.io/consullex_site/icon-maskable.svg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Consullex | Segurança Jurídica Inteligente">
+    <meta name="twitter:description" content="Segurança jurídica inteligente para empresas e pessoas. Baixe o aplicativo gratuito.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@graph":[
+      {"@type":"Organization","@id":"https://micheleto-product.github.io/consullex_site/#org","name":"Consullex","url":"https://micheleto-product.github.io/consullex_site/","logo":"https://micheleto-product.github.io/consullex_site/icon.svg","description":"Segurança jurídica inteligente para empresas e pessoas."},
+      {"@type":"WebSite","@id":"https://micheleto-product.github.io/consullex_site/#site","url":"https://micheleto-product.github.io/consullex_site/","name":"Consullex","inLanguage":"pt-BR","publisher":{"@id":"https://micheleto-product.github.io/consullex_site/#org"}}
+    ]}
+    </script>
     <meta name="theme-color" content="#0D1B2A">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -21,7 +41,7 @@
 
     <!-- Topbar Promo -->
     <div class="topbar">
-        <p>Qual é o seu maior desafio jurídico? <strong>Responda e ganhe um diagnóstico gratuito.</strong></p>
+        <p>Qual é o seu maior desafio jurídico? <strong>Comece pelos guias gratuitos da Consullex.</strong> <a href="artigos/">Ver artigos</a></p>
     </div>
 
     <!-- Header / Nav -->
@@ -31,7 +51,7 @@
             <a href="roots/empresas/empresas.html">Para empresas</a>
             <a href="#">Para você</a>
             <a href="#">Para especialistas</a>
-            <a href="#">Para parceiros</a>
+            <a href="artigos/">Artigos</a>
         </nav>
         <div class="nav-actions">
             <button type="button" class="btn-download-app" data-install-app><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6 11 6 6 6-6"/><path d="M4 21h16"/></svg>Baixar aplicativo</button>
@@ -50,7 +70,7 @@
             <div class="hero-actions"><button type="button" class="btn-download-app" data-install-app><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6 11 6 6 6-6"/><path d="M4 21h16"/></svg>Baixar aplicativo</button><button class="btn-outline-dark">Agendar demonstração</button></div>
         </div>
         <div class="hero-image-wrapper">
-            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800" alt="Equipe de trabalho" class="main-img">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800" alt="Equipe de trabalho em reunião" class="main-img" width="800" height="533" fetchpriority="high" decoding="async">
             
             <!-- Elementos flutuantes estilo Zenklub -->
             <div class="floating-card user-card">
@@ -58,22 +78,12 @@
                 <div class="avatar"></div>
             </div>
             <div class="floating-card qr-card">
-                <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https%3A%2F%2Fmicheleto-product.github.io%2Fconsullex_site%2F" alt="QR Code">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https%3A%2F%2Fmicheleto-product.github.io%2Fconsullex_site%2F" alt="QR Code para abrir a Consullex no celular" width="100" height="100" loading="lazy" decoding="async">
                 <p>Escaneie o QR code e baixe o app</p>
             </div>
         </div>
     </section>
 
-    <!-- Logos de Clientes (Base do Print 1) -->
-    <section class="trusted-by">
-        <div class="logos-grid">
-            <span>Logo Empresa 1</span>
-            <span>Logo Empresa 2</span>
-            <span>Logo Empresa 3</span>
-            <span>Logo Empresa 4</span>
-            <span>Logo Empresa 5</span>
-        </div>
-    </section>
 
     <!-- Print 2: Stats / App View -->
     <section class="stats-section">
@@ -91,51 +101,23 @@
         <div class="stats-content">
             <h2>Cuidamos da segurança jurídica com tecnologia e dados</h2>
             <div class="stats-grid">
-                <div class="stat-item">
-                    <h3>71%</h3>
-                    <p>consideram a Consullex um dos <strong>top 3 benefícios</strong> que a empresa oferece.</p>
-                </div>
-                <div class="stat-item">
-                    <h3>84%</h3>
-                    <p>relatam impacto positivo em <strong>agilidade de contratos</strong>.</p>
-                </div>
-                <div class="stat-item">
-                    <h3>82%</h3>
-                    <p>perceberam <strong>melhora na conformidade (LGPD)</strong>.</p>
-                </div>
-                <div class="stat-item">
-                    <h3>97%</h3>
-                    <p>sentiram <strong>redução de passivos e multas</strong>.</p>
-                </div>
+                <div class="stat-item"><h3>Contratos</h3><p>modelos, revisão e prazos organizados antes da assinatura.</p></div>
+                <div class="stat-item"><h3>LGPD</h3><p>dados pessoais mapeados, com base legal e responsáveis definidos.</p></div>
+                <div class="stat-item"><h3>Trabalhista</h3><p>rotinas, registros e políticas claras para reduzir passivos.</p></div>
+                <div class="stat-item"><h3>Societário</h3><p>atos, sócios e obrigações acompanhados sem depender de memória.</p></div>
             </div>
         </div>
     </section>
 
-    <!-- Print 3: Testimonials Section -->
+    <!-- Como funciona -->
     <section class="testimonials-dark">
-        <div class="test-header">
-            <h2>O que diz <strong>quem já começou</strong> a proteger sua empresa</h2>
-        </div>
-        <div class="test-card-large">
-            <div class="avatars-col">
-                <div class="avatar-circle active" style="background-image: url('https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=100');"></div>
-                <div class="avatar-circle" style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=100');"></div>
-                <div class="avatar-circle" style="background-image: url('https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=100');"></div>
-            </div>
-            <div class="test-content">
-                <p>“Em um momento de crescimento e necessidade de escalar com segurança, a Consullex é uma prova real de como mitigamos riscos rapidamente.<br><br>
-                Nossos líderes utilizam para embasar decisões contratuais, enquanto o RH possui suporte total para questões trabalhistas. O cuidado com a empresa e a barra alta são aspectos da nossa cultura, e a Consullex nos ajuda a manter ambos.”</p>
-                <div class="test-author">
-                    <strong>Daniel Kobata</strong>
-                    <span>Diretor de Operações</span>
-                    <button class="btn-outline-light">Veja o case</button>
-                </div>
-            </div>
-            <div class="test-arrows">
-                <button>↑</button>
-                <button>↓</button>
-            </div>
-        </div>
+        <div class="test-header"><h2>Como funciona, <strong>em três passos</strong></h2></div>
+        <div class="test-card-large"><div class="test-content">
+            <p><strong>1. Descreva a necessidade.</strong> Conte o desafio jurídico da sua empresa ou da sua vida pessoal, sem juridiquês.</p>
+            <p><strong>2. Fale com um especialista.</strong> Agende uma consultoria online ou presencial e entenda riscos, prazos e próximos passos.</p>
+            <p><strong>3. Acompanhe pelo painel.</strong> Contratos, documentos e pendências organizados em um só lugar, no celular ou no computador.</p>
+            <div class="test-author"><a class="btn-outline-light" href="artigos/">Ler os guias gratuitos</a></div>
+        </div></div>
     </section>
 
     <!-- Print 4: Features / Data-driven -->
@@ -143,14 +125,14 @@
         <div class="features-image">
             <!-- Elementos flutuantes simulando dados -->
             <div class="floating-data d1">
-                <span>Contratos revisados</span>
-                <strong>150 ↑ 15%</strong>
+                <span>Contratos</span>
+                <strong>revisão e prazos</strong>
             </div>
             <div class="floating-data d2">
-                <span>Passivos evitados</span>
-                <strong>R$ 2M</strong>
+                <span>Riscos</span>
+                <strong>mapa e prioridades</strong>
             </div>
-            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32d7?auto=format&fit=crop&w=600" alt="Homem analisando dados" class="main-img" style="border-radius: 16px;">
+            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32d7?auto=format&fit=crop&w=600" alt="Profissional analisando documentos" class="main-img" width="600" height="400" loading="lazy" decoding="async" style="border-radius: 16px;">
         </div>
         <div class="features-text">
             <h2>Cuidado corporativo contínuo, <strong>data-driven</strong></h2>
@@ -159,21 +141,21 @@
                     <div class="f-icon">🔍</div>
                     <div class="f-desc">
                         <h4>Tecnologia impulsionando a segurança</h4>
-                        <p>Temos um time multidisciplinar que, através de tecnologia, busca sempre as melhores soluções sobre compliance.</p>
+                        <p>Tecnologia para organizar documentos, prazos e riscos, com especialistas para decidir com você.</p>
                     </div>
                 </div>
                 <div class="f-item">
                     <div class="f-icon">📊</div>
                     <div class="f-desc">
                         <h4>Transformação orientada por dados</h4>
-                        <p>Todo mês, um relatório com os resultados, métricas e níveis de risco estruturado para evolução da empresa.</p>
+                        <p>Um painel com pendências, prazos e níveis de risco para você decidir com clareza, sem planilha solta.</p>
                     </div>
                 </div>
                 <div class="f-item">
                     <div class="f-icon">⏱️</div>
                     <div class="f-desc">
                         <h4>Estamos sempre com você</h4>
-                        <p>Todo dia e a qualquer hora, nossos especialistas estarão disponíveis para atendimento. Basta um clique.</p>
+                        <p>Agende a consultoria no horário que funciona para você, online ou presencial.</p>
                     </div>
                 </div>
             </div>
@@ -184,8 +166,8 @@
     <section class="lead-capture-dark">
         <div class="lead-text">
             <h2>Empresas líderes sabem a importância da segurança jurídica</h2>
-            <p>Acreditamos no poder da prevenção e, por isso, somos referência no Brasil. Vá além de um escritório comum e conte com um parceiro tecnológico.</p>
-            <p><small>Garanta a Consullex com condições especiais e esteja em conformidade com a LGPD e CLT.</small></p>
+            <p>Acreditamos no poder da prevenção: identificar o risco cedo custa menos tempo e menos retrabalho do que apagar incêndio depois.</p>
+            <p><small>Comece pelos guias gratuitos e, quando precisar, fale com um especialista.</small></p>
         </div>
         <div class="lead-form-box">
             <h3>Agende uma conversa conosco</h3>
@@ -205,27 +187,27 @@
     <section class="blog-section">
         <div class="blog-grid">
             <div class="blog-card">
-                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=400" alt="Blog">
+                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=400" alt="Planejamento de compliance em mesa de reunião" width="400" height="267" loading="lazy" decoding="async">
                 <div class="b-content">
-                    <span class="b-tag">7 min de leitura</span>
-                    <h4>O que incluir no seu programa de compliance preventivo?</h4>
-                    <a href="#">Leia mais →</a>
+                    <span class="b-tag">Guia prático</span>
+                    <h4>Compliance preventivo: o que incluir no programa da sua empresa</h4>
+                    <a href="artigos/compliance-preventivo.html">Leia mais →</a>
                 </div>
             </div>
             <div class="blog-card">
-                <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=400" alt="Blog">
+                <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=400" alt="Profissional trabalhando com dados no computador" width="400" height="267" loading="lazy" decoding="async">
                 <div class="b-content">
-                    <span class="b-tag">8 min de leitura</span>
-                    <h4>Diversidade, igualdade e segurança na contratação</h4>
-                    <a href="#">Leia mais →</a>
+                    <span class="b-tag">Checklist</span>
+                    <h4>LGPD para pequenas empresas: checklist para começar sem travar a operação</h4>
+                    <a href="artigos/lgpd-pequenas-empresas.html">Leia mais →</a>
                 </div>
             </div>
             <div class="blog-card">
-                <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=400" alt="Blog">
+                <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=400" alt="Acordo de trabalho com aperto de mãos" width="400" height="267" loading="lazy" decoding="async">
                 <div class="b-content">
-                    <span class="b-tag">2 horas de vídeo</span>
-                    <h4>Vamos falar sobre passivos trabalhistas no home office?</h4>
-                    <a href="#">Assista agora →</a>
+                    <span class="b-tag">Guia prático</span>
+                    <h4>Passivo trabalhista no home office: como evitar os erros mais comuns</h4>
+                    <a href="artigos/passivo-trabalhista-home-office.html">Leia mais →</a>
                 </div>
             </div>
         </div>
@@ -243,7 +225,7 @@
             </div>
             <div>
                 <h4>Ajuda</h4>
-                <a href="#">Perguntas frequentes</a>
+                <a href="artigos/">Artigos e guias</a>
                 <a href="#">Política de privacidade</a>
                 <a href="#">Termos de uso</a>
             </div>
@@ -267,7 +249,7 @@
 
             <div class="modal-options">
                 <!-- Opção 1: Cliente -->
-                <a href="login.html" class="modal-option-card">
+                <a href="login/login.html" class="modal-option-card">
                     <div class="option-icon">👤</div>
                     <div class="option-text">
                         <h4>Cliente</h4>
@@ -276,7 +258,7 @@
                 </a>
                 
                 <!-- Opção 2: Especialista -->
-                <a href="login.html" class="modal-option-card">
+                <a href="login/login.html" class="modal-option-card">
                     <div class="option-icon">⚖️</div>
                     <div class="option-text">
                         <h4>Especialista</h4>
@@ -285,7 +267,7 @@
                 </a>
 
                 <!-- Opção 3: Empresa -->
-                <a href="login.html" class="modal-option-card">
+                <a href="login/login.html" class="modal-option-card">
                     <div class="option-icon">🏢</div>
                     <div class="option-text">
                         <h4>Empresa</h4>

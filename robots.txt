@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://micheleto-product.github.io/consullex_site/sitemap.xml

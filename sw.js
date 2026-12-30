@@ -1,6 +1,6 @@
 /* Consullex PWA service worker */
-const CACHE = "consullex-v1";
-const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-maskable.svg", "./css/style.css", "./css/pwa.css", "./js/pwa.js"];
+const CACHE = "consullex-v2";
+const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-maskable.svg", "./css/style.css", "./css/pwa.css", "./js/pwa.js", "./css/artigos.css", "./artigos/", "./artigos/compliance-preventivo.html", "./artigos/lgpd-pequenas-empresas.html", "./artigos/passivo-trabalhista-home-office.html"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
