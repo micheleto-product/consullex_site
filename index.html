@@ -5,6 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Consullex | Segurança Jurídica Inteligente</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pwa.css">
+    <meta name="description" content="Consullex: segurança jurídica inteligente para pessoas e empresas. Baixe o aplicativo gratuito e agende consultorias com especialistas.">
+    <meta name="theme-color" content="#0D1B2A">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Consullex">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon.svg">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -16,7 +26,7 @@
 
     <!-- Header / Nav -->
     <header class="navbar">
-        <div class="logo">CONSULLEX</div>
+        <div class="logo"><img src="icon.svg" alt="Logo Consullex">CONSULLEX</div>
         <nav class="nav-links">
             <a href="roots/empresas/empresas.html">Para empresas</a>
             <a href="#">Para você</a>
@@ -24,6 +34,7 @@
             <a href="#">Para parceiros</a>
         </nav>
         <div class="nav-actions">
+            <button type="button" class="btn-download-app" data-install-app><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6 11 6 6 6-6"/><path d="M4 21h16"/></svg>Baixar aplicativo</button>
             <a href="#" class="btn-primary">Agendar demonstração</a>
             <a href="#" class="link-text">Criar conta</a>
             <a href="login/login.html" class="btn-primary btn-login">Entrar</a>
@@ -36,7 +47,7 @@
             <span class="badge">O melhor benefício jurídico para sua empresa</span>
             <h1>Segurança jurídica é para todo negócio</h1>
             <p>Impulsionamos o crescimento seguro. Da consultoria preventiva à resolução de conflitos, acelere a mudança que quer ver na sua empresa.</p>
-            <button class="btn-outline-dark">Agendar demonstração</button>
+            <div class="hero-actions"><button type="button" class="btn-download-app" data-install-app><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6 11 6 6 6-6"/><path d="M4 21h16"/></svg>Baixar aplicativo</button><button class="btn-outline-dark">Agendar demonstração</button></div>
         </div>
         <div class="hero-image-wrapper">
             <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800" alt="Equipe de trabalho" class="main-img">
@@ -47,7 +58,7 @@
                 <div class="avatar"></div>
             </div>
             <div class="floating-card qr-card">
-                <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=consullex" alt="QR Code">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https%3A%2F%2Fmicheleto-product.github.io%2Fconsullex_site%2F" alt="QR Code">
                 <p>Escaneie o QR code e baixe o app</p>
             </div>
         </div>
@@ -285,5 +296,7 @@
         </div>
     </div>
 
+    <script src="js/script.js"></script>
+    <script src="js/pwa.js"></script>
 </body>
 </html>
