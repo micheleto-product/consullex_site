@@ -32,6 +32,9 @@
 - [Contrato de confidencialidade (NDA)](https://micheleto-product.github.io/consullex_site/artigos/contrato-de-confidencialidade-nda.html)
 - [Termos de uso de site e aplicativo](https://micheleto-product.github.io/consullex_site/artigos/termos-de-uso-site-e-aplicativo.html)
 
+- [Contrato com freelancer](https://micheleto-product.github.io/consullex_site/artigos/contrato-com-freelancer.html)
+- [Política de troca e devolução no e-commerce](https://micheleto-product.github.io/consullex_site/artigos/politica-de-troca-e-devolucao-ecommerce.html)
+
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
 - [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)
