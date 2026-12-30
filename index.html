@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/pwa.css">
     <meta name="description" content="Consullex: segurança jurídica inteligente para pessoas e empresas. Baixe o aplicativo gratuito e agende consultorias com especialistas.">
     <meta name="robots" content="index, follow">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <link rel="canonical" href="https://micheleto-product.github.io/consullex_site/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Consullex">
@@ -24,7 +25,8 @@
     <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[
       {"@type":"Organization","@id":"https://micheleto-product.github.io/consullex_site/#org","name":"Consullex","url":"https://micheleto-product.github.io/consullex_site/","logo":"https://micheleto-product.github.io/consullex_site/icon.svg","description":"Segurança jurídica inteligente para empresas e pessoas."},
-      {"@type":"WebSite","@id":"https://micheleto-product.github.io/consullex_site/#site","url":"https://micheleto-product.github.io/consullex_site/","name":"Consullex","inLanguage":"pt-BR","publisher":{"@id":"https://micheleto-product.github.io/consullex_site/#org"}}
+      {"@type":"WebSite","@id":"https://micheleto-product.github.io/consullex_site/#site","url":"https://micheleto-product.github.io/consullex_site/","name":"Consullex","inLanguage":"pt-BR","publisher":{"@id":"https://micheleto-product.github.io/consullex_site/#org"}},
+      {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que é a Consullex?", "acceptedAnswer": {"@type": "Answer", "text": "A Consullex organiza a segurança jurídica de empresas e pessoas: guias práticos gratuitos, aplicativo instalável e consultorias com especialistas para contratos, LGPD, riscos trabalhistas e societário."}}, {"@type": "Question", "name": "Baixar o aplicativo é gratuito?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O aplicativo da Consullex é gratuito e instala direto do navegador, sem loja de aplicativos: toque em Baixar aplicativo nesta página e siga a instrução do seu aparelho."}}, {"@type": "Question", "name": "Os artigos substituem um advogado?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Os guias são conteúdo informativo e geral. Eles ajudam a entender o tema e a fazer as perguntas certas, mas não substituem a análise de um advogado sobre o seu caso concreto."}}, {"@type": "Question", "name": "Para quem a Consullex serve?", "acceptedAnswer": {"@type": "Answer", "text": "Para empresas que querem prevenir riscos jurídicos e para pessoas que precisam de orientação com especialistas, online ou presencial."}}, {"@type": "Question", "name": "Como começo?", "acceptedAnswer": {"@type": "Answer", "text": "Comece pelos guias gratuitos na página de artigos, baixe o aplicativo e, quando precisar, agende uma conversa com um especialista."}}]}
     ]}
     </script>
     <meta name="theme-color" content="#0D1B2A">
@@ -38,6 +40,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
     <!-- Topbar Promo -->
     <div class="topbar">
@@ -47,7 +50,7 @@
     <!-- Header / Nav -->
     <header class="navbar">
         <div class="logo"><img src="icon.svg" alt="Logo Consullex">CONSULLEX</div>
-        <nav class="nav-links">
+        <nav class="nav-links" aria-label="Principal">
             <a href="roots/empresas/empresas.html">Para empresas</a>
             <a href="#">Para você</a>
             <a href="#">Para especialistas</a>
@@ -61,13 +64,14 @@
         </div>
     </header>
 
+    <main id="conteudo">
     <!-- Print 1: Hero Section -->
     <section class="hero">
         <div class="hero-content">
             <span class="badge">O melhor benefício jurídico para sua empresa</span>
             <h1>Segurança jurídica é para todo negócio</h1>
             <p>Impulsionamos o crescimento seguro. Da consultoria preventiva à resolução de conflitos, acelere a mudança que quer ver na sua empresa.</p>
-            <div class="hero-actions"><button type="button" class="btn-download-app" data-install-app><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6 11 6 6 6-6"/><path d="M4 21h16"/></svg>Baixar aplicativo</button><button class="btn-outline-dark">Agendar demonstração</button></div>
+            <div class="hero-actions"><button type="button" class="btn-download-app" data-install-app><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6 11 6 6 6-6"/><path d="M4 21h16"/></svg>Baixar aplicativo</button><button type="button" class="btn-outline-dark">Agendar demonstração</button></div>
         </div>
         <div class="hero-image-wrapper">
             <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800" alt="Equipe de trabalho em reunião" class="main-img" width="800" height="533" fetchpriority="high" decoding="async">
@@ -171,16 +175,26 @@
         </div>
         <div class="lead-form-box">
             <h3>Agende uma conversa conosco</h3>
-            <form>
-                <label>E-mail profissional*</label>
-                <input type="email" placeholder="nome@empresa.com.br">
+            <form action="mailto:contato@consullex.com.br" method="post" enctype="text/plain">
+                <label for="lead-email">E-mail profissional*</label>
+                <input id="lead-email" name="email" type="email" required autocomplete="email" placeholder="nome@empresa.com.br" aria-describedby="lead-note">
                 <div class="progress-bar-container">
                     <span class="step-num">1/4</span>
                     <div class="p-bar"><div class="p-fill"></div></div>
                 </div>
-                <button class="btn-primary">Próximo</button>
+                <button type="submit" class="btn-primary">Enviar e-mail</button>
+                <p class="lead-note" id="lead-note">Ao enviar, seu aplicativo de e-mail abre com a mensagem pronta para a Consullex. Sem cadastro e sem custo.</p>
             </form>
         </div>
+    </section>
+
+    <section class="faq-section" aria-labelledby="faq-titulo">
+        <h2 id="faq-titulo">Perguntas frequentes</h2>
+        <details><summary>O que é a Consullex?</summary><p>A Consullex organiza a segurança jurídica de empresas e pessoas: guias práticos gratuitos, aplicativo instalável e consultorias com especialistas para contratos, LGPD, riscos trabalhistas e societário.</p></details>
+        <details><summary>Baixar o aplicativo é gratuito?</summary><p>Sim. O aplicativo da Consullex é gratuito e instala direto do navegador, sem loja de aplicativos: toque em Baixar aplicativo nesta página e siga a instrução do seu aparelho.</p></details>
+        <details><summary>Os artigos substituem um advogado?</summary><p>Não. Os guias são conteúdo informativo e geral. Eles ajudam a entender o tema e a fazer as perguntas certas, mas não substituem a análise de um advogado sobre o seu caso concreto.</p></details>
+        <details><summary>Para quem a Consullex serve?</summary><p>Para empresas que querem prevenir riscos jurídicos e para pessoas que precisam de orientação com especialistas, online ou presencial.</p></details>
+        <details><summary>Como começo?</summary><p>Comece pelos guias gratuitos na página de artigos, baixe o aplicativo e, quando precisar, agende uma conversa com um especialista.</p></details>
     </section>
 
     <!-- Print 6: Blog & Footer -->
@@ -211,7 +225,10 @@
                 </div>
             </div>
         </div>
+        <p style="text-align:center"><a href="artigos/">Ver todos os guias gratuitos →</a></p>
     </section>
+
+    </main>
 
     <footer class="site-footer">
         <div class="footer-grid">
@@ -226,21 +243,21 @@
             <div>
                 <h4>Ajuda</h4>
                 <a href="artigos/">Artigos e guias</a>
-                <a href="#">Política de privacidade</a>
-                <a href="#">Termos de uso</a>
+                <a href="privacidade.html">Política de privacidade</a>
+                <a href="termos.html">Termos de uso</a>
             </div>
             <div>
                 <h4>Atendimento</h4>
                 <p>De segunda à sexta das 09h às 18h</p>
-                <a href="#">contato@consullex.com.br</a>
+                <a href="mailto:contato@consullex.com.br">contato@consullex.com.br</a>
             </div>
         </div>
     </footer>
 
     <!-- Modal de Seleção de Login -->
-    <div class="modal-overlay" id="loginModal">
+    <div class="modal-overlay" id="loginModal" role="dialog" aria-modal="true" aria-label="Como você quer acessar a Consullex">
         <div class="modal-content">
-            <button class="modal-close" id="closeModal">&times;</button>
+            <button type="button" class="modal-close" id="closeModal" aria-label="Fechar">&times;</button>
             
             <div class="modal-header">
                 <h2>Como você quer acessar a Consullex?</h2>

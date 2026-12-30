@@ -1,0 +1,21 @@
+# Consullex
+
+> Segurança jurídica inteligente para empresas e pessoas: guias práticos gratuitos, aplicativo instalável (PWA) e consultorias com especialistas.
+
+## Páginas principais
+- [Página inicial](https://micheleto-product.github.io/consullex_site/): proposta, como funciona e baixar o aplicativo.
+- [Artigos e guias](https://micheleto-product.github.io/consullex_site/artigos/): todos os guias gratuitos.
+
+## Guias
+- [Compliance preventivo](https://micheleto-product.github.io/consullex_site/artigos/compliance-preventivo.html)
+- [LGPD para pequenas empresas](https://micheleto-product.github.io/consullex_site/artigos/lgpd-pequenas-empresas.html)
+- [Passivo trabalhista no home office](https://micheleto-product.github.io/consullex_site/artigos/passivo-trabalhista-home-office.html)
+- [Revisão de contratos comerciais](https://micheleto-product.github.io/consullex_site/artigos/revisao-de-contratos-comerciais.html)
+- [Acordo de sócios](https://micheleto-product.github.io/consullex_site/artigos/acordo-de-socios.html)
+- [Registro de marca](https://micheleto-product.github.io/consullex_site/artigos/registro-de-marca.html)
+
+## Institucional
+- [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
+- [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)
+
+Conteúdo informativo e geral; não substitui análise de advogado sobre o caso concreto.

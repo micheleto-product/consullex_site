@@ -1,6 +1,6 @@
 /* Consullex PWA service worker */
-const CACHE = "consullex-v2";
-const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-maskable.svg", "./css/style.css", "./css/pwa.css", "./js/pwa.js", "./css/artigos.css", "./artigos/", "./artigos/compliance-preventivo.html", "./artigos/lgpd-pequenas-empresas.html", "./artigos/passivo-trabalhista-home-office.html"];
+const CACHE = "consullex-v3";
+const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-maskable.svg", "./css/style.css", "./css/pwa.css", "./js/pwa.js", "./css/artigos.css", "./artigos/", "./artigos/compliance-preventivo.html", "./artigos/lgpd-pequenas-empresas.html", "./artigos/passivo-trabalhista-home-office.html", "./artigos/revisao-de-contratos-comerciais.html", "./artigos/acordo-de-socios.html", "./artigos/registro-de-marca.html", "./privacidade.html", "./termos.html"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -22,6 +22,7 @@ self.addEventListener("fetch", (event) => {
   event.respondWith(
     fetch(request)
       .then((response) => {
+        if (!response.ok) return response;
         const copy = response.clone();
         caches.open(CACHE).then((cache) => cache.put(request, copy));
         return response;

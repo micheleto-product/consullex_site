@@ -52,3 +52,27 @@
   .navbar { padding: 14px 5%; }
   .btn-download-app { padding: 9px 14px; font-size: 0.88rem; }
 }
+
+/* UX, acessibilidade e anti-overflow (ciclo 30/12/2026) */
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:clip;max-width:100%}
+img,svg,video{max-width:100%;height:auto}
+a,button,input{min-height:44px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #1db584;outline-offset:2px}
+.skip-link{position:absolute;left:-9999px;top:0;background:#fff;color:#0d1b2a;padding:10px 16px;z-index:1200;border-radius:0 0 10px 0;font-weight:700}
+.skip-link:focus{left:0}
+.navbar{flex-wrap:wrap;gap:10px}
+.nav-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.faq-section{max-width:860px;margin:0 auto;padding:56px 20px}
+.faq-section h2{text-align:center;margin-bottom:24px}
+.faq-section details{background:#fff;border:1px solid #dfe7ee;border-radius:14px;padding:16px 20px;margin:12px 0}
+.faq-section summary{cursor:pointer;font-weight:700;color:#0d1b2a;min-height:44px;display:flex;align-items:center}
+.faq-section details p{color:#33475e;line-height:1.65}
+.lead-note{font-size:.85rem;color:inherit;opacity:.85;margin-top:8px}
+@media (max-width:640px){
+  .hero,.stats-section,.features-list-section,.lead-capture-dark{padding-left:5%;padding-right:5%}
+  .floating-card{max-width:82vw}
+  .btn-download-app{white-space:normal;text-align:center;justify-content:center}
+  .footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
