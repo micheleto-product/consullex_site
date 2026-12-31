@@ -47,6 +47,9 @@
 - [Rescisão de contrato de trabalho e verbas: prazos e cálculo](https://micheleto-product.github.io/consullex_site/artigos/rescisao-de-contrato-de-trabalho-e-verbas.html)
 - [Responsabilidade civil do sócio: limites da proteção patrimonial](https://micheleto-product.github.io/consullex_site/artigos/responsabilidade-civil-do-socio.html)
 
+- [Sucessão empresarial: planejamento da transição](https://micheleto-product.github.io/consullex_site/artigos/sucessao-empresarial-planejamento.html)
+- [Compra e venda de empresa: due diligence e contrato](https://micheleto-product.github.io/consullex_site/artigos/compra-e-venda-de-empresa.html)
+
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
 - [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)
