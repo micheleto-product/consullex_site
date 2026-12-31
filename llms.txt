@@ -50,6 +50,9 @@
 - [Sucessão empresarial: planejamento da transição](https://micheleto-product.github.io/consullex_site/artigos/sucessao-empresarial-planejamento.html)
 - [Compra e venda de empresa: due diligence e contrato](https://micheleto-product.github.io/consullex_site/artigos/compra-e-venda-de-empresa.html)
 
+- [Sociedade limitada unipessoal (SLU)](https://micheleto-product.github.io/consullex_site/artigos/sociedade-limitada-unipessoal.html)
+- [Recuperação de crédito tributário](https://micheleto-product.github.io/consullex_site/artigos/recuperacao-de-credito-tributario.html)
+
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
 - [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)
