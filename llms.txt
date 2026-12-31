@@ -41,6 +41,9 @@
 - [Contrato de distribuição e representação comercial](https://micheleto-product.github.io/consullex_site/artigos/contrato-de-distribuicao-e-representacao-comercial.html)
 - [Plano de saúde empresarial: reajuste e coparticipação](https://micheleto-product.github.io/consullex_site/artigos/plano-de-saude-empresarial-reajuste.html)
 
+- [Contrato de franquia: COF, taxas e território](https://micheleto-product.github.io/consullex_site/artigos/contrato-de-franquia.html)
+- [Holding patrimonial familiar: quando faz sentido](https://micheleto-product.github.io/consullex_site/artigos/holding-patrimonial-familiar.html)
+
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
 - [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)
