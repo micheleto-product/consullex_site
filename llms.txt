@@ -53,6 +53,9 @@
 - [Sociedade limitada unipessoal (SLU)](https://micheleto-product.github.io/consullex_site/artigos/sociedade-limitada-unipessoal.html)
 - [Recuperação de crédito tributário](https://micheleto-product.github.io/consullex_site/artigos/recuperacao-de-credito-tributario.html)
 
+- [Alteração de contrato social](https://micheleto-product.github.io/consullex_site/artigos/alteracao-de-contrato-social.html)
+- [Encerramento de empresa](https://micheleto-product.github.io/consullex_site/artigos/encerramento-de-empresa-baixa.html)
+
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
 - [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)
