@@ -38,6 +38,9 @@
 - [Contrato de parceria comercial](https://micheleto-product.github.io/consullex_site/artigos/contrato-de-parceria-comercial.html)
 - [Inadimplência de mensalidade em escola e academia](https://micheleto-product.github.io/consullex_site/artigos/inadimplencia-mensalidade-escolar-academia.html)
 
+- [Contrato de distribuição e representação comercial](https://micheleto-product.github.io/consullex_site/artigos/contrato-de-distribuicao-e-representacao-comercial.html)
+- [Plano de saúde empresarial: reajuste e coparticipação](https://micheleto-product.github.io/consullex_site/artigos/plano-de-saude-empresarial-reajuste.html)
+
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
 - [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)
