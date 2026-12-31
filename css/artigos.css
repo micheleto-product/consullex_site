@@ -23,3 +23,10 @@ img{max-width:100%;height:auto}
 .wrap,.card,.cta{overflow-wrap:break-word}
 .top nav a{padding:8px 2px;display:inline-block}
 @media (max-width:480px){.wrap{padding:22px 16px 56px}.card{padding:18px}.cta{padding:20px}}
+
+.busca{margin:20px 0 4px}.busca label{font-weight:700;color:#0d1b2a;display:block;margin-bottom:8px}
+.busca-linha{display:flex;gap:8px;flex-wrap:wrap}
+.busca input{flex:1 1 220px;min-width:0;min-height:48px;padding:12px 14px;font-size:1rem;border:1px solid #b9c8d6;border-radius:12px;background:#fff;color:#16283c}
+.busca input:focus-visible{outline:3px solid #1db584;outline-offset:2px}
+.busca button{min-height:48px;padding:12px 18px;font-size:1rem;font-weight:700;border:1px solid #0b6e4f;border-radius:12px;background:#fff;color:#0b6e4f;cursor:pointer}
+.card[hidden]{display:none}
