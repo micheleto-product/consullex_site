@@ -44,6 +44,9 @@
 - [Contrato de franquia: COF, taxas e território](https://micheleto-product.github.io/consullex_site/artigos/contrato-de-franquia.html)
 - [Holding patrimonial familiar: quando faz sentido](https://micheleto-product.github.io/consullex_site/artigos/holding-patrimonial-familiar.html)
 
+- [Rescisão de contrato de trabalho e verbas: prazos e cálculo](https://micheleto-product.github.io/consullex_site/artigos/rescisao-de-contrato-de-trabalho-e-verbas.html)
+- [Responsabilidade civil do sócio: limites da proteção patrimonial](https://micheleto-product.github.io/consullex_site/artigos/responsabilidade-civil-do-socio.html)
+
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
 - [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)
