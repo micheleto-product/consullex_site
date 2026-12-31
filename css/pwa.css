@@ -76,3 +76,16 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #1db5
   .footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.triagem{max-width:860px;margin:0 auto;padding:56px 20px 8px}
+.triagem h2{text-align:center;margin-bottom:12px}
+.triagem>p{text-align:center;color:#33475e;line-height:1.65;max-width:640px;margin:0 auto 20px}
+.triagem-form label{font-weight:700;color:#0d1b2a;display:block;margin-bottom:8px}
+.triagem-linha{display:flex;gap:8px;flex-wrap:wrap}
+.triagem select{flex:1 1 260px;min-width:0;min-height:52px;padding:12px 14px;font-size:1rem;border:1px solid #b9c8d6;border-radius:12px;background:#fff;color:#16283c}
+.triagem select:focus-visible{outline:3px solid #1db584;outline-offset:2px}
+.triagem button{min-height:52px;padding:12px 18px;font-size:1rem;font-weight:700;border:1px solid #0b6e4f;border-radius:12px;background:#fff;color:#0b6e4f;cursor:pointer}
+.triagem-resultado:not(:empty){margin-top:18px;background:#f2f8f5;border:1px solid #cfe6da;border-radius:14px;padding:18px 20px}
+.triagem-resultado h3{margin:0 0 10px;color:#0d1b2a}
+.triagem-resultado ul{margin:0 0 12px;padding-left:20px;line-height:1.9}
+.triagem-resultado p{margin:0}

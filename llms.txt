@@ -61,6 +61,8 @@
 
 - [Contrato de comodato](https://micheleto-product.github.io/consullex_site/artigos/contrato-de-comodato.html)
 
+- [Usucapião extrajudicial](https://micheleto-product.github.io/consullex_site/artigos/usucapiao-extrajudicial.html)
+
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
 - [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)

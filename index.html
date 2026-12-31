@@ -185,6 +185,31 @@
         </div>
     </section>
 
+
+    <section class="triagem" aria-labelledby="triagem-titulo">
+        <h2 id="triagem-titulo">Por onde começar? Triagem rápida</h2>
+        <p>Escolha o tema que mais parece com o seu momento. A recomendação aparece aqui mesmo, sem cadastro e sem enviar nenhum dado.</p>
+        <form class="triagem-form" onsubmit="return false">
+            <label for="triagem-tema">O que você precisa resolver agora?</label>
+            <div class="triagem-linha">
+                <select id="triagem-tema" name="tema" aria-describedby="triagem-resultado">
+                    <option value="">Selecione um tema…</option>
+                    <option value="contratos">Contrato para assinar, revisar ou encerrar</option>
+                    <option value="socios">Sócios, sociedade ou entrada e saída de sócio</option>
+                    <option value="trabalhista">Equipe, contratação ou desligamento</option>
+                    <option value="dados">LGPD, dados de clientes ou site e aplicativo</option>
+                    <option value="cobranca">Cliente que não pagou ou cobrança</option>
+                    <option value="marca">Marca, nome ou identidade do negócio</option>
+                    <option value="imovel">Imóvel, posse ou uso de bem de outra pessoa</option>
+                    <option value="empresa">Abrir, mudar ou encerrar a empresa</option>
+                </select>
+                <button id="triagem-limpar" type="button" hidden>Limpar</button>
+            </div>
+        </form>
+        <div id="triagem-resultado" class="triagem-resultado" aria-live="polite"></div>
+        <noscript><p>Sem JavaScript, comece pela <a href="artigos/">lista completa de guias gratuitos</a> ou pela busca de temas nela.</p></noscript>
+    </section>
+
     <section class="faq-section" aria-labelledby="faq-titulo">
         <h2 id="faq-titulo">Perguntas frequentes</h2>
         <details><summary>O que é a Consullex?</summary><p>A Consullex organiza a segurança jurídica de empresas e pessoas: guias práticos gratuitos, aplicativo instalável e consultorias com especialistas para contratos, LGPD, riscos trabalhistas e societário.</p></details>
@@ -222,7 +247,7 @@
                 </div>
             </div>
         </div>
-        <p style="text-align:center">Guias recentes: <a href="artigos/encerramento-de-empresa-baixa.html">Encerramento de empresa</a> · <a href="artigos/dissolucao-parcial-de-sociedade.html">Dissolução parcial de sociedade</a> · <a href="artigos/contrato-de-arrendamento-rural.html">Arrendamento rural</a> · <a href="artigos/contrato-de-comodato.html">Contrato de comodato</a></p>
+        <p style="text-align:center">Guias recentes: <a href="artigos/dissolucao-parcial-de-sociedade.html">Dissolução parcial de sociedade</a> · <a href="artigos/contrato-de-arrendamento-rural.html">Arrendamento rural</a> · <a href="artigos/contrato-de-comodato.html">Contrato de comodato</a> · <a href="artigos/usucapiao-extrajudicial.html">Usucapião extrajudicial</a></p>
         <p style="text-align:center"><a href="artigos/">Ver todos os guias gratuitos →</a></p>
     </section>
 
@@ -293,6 +318,7 @@
         </div>
     </div>
 
+    <script src="js/triagem.js" defer></script>
     <script src="js/script.js"></script>
     <script src="js/pwa.js"></script>
 </body>
