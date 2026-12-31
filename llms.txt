@@ -59,6 +59,8 @@
 - [Dissolução parcial de sociedade](https://micheleto-product.github.io/consullex_site/artigos/dissolucao-parcial-de-sociedade.html)
 - [Contrato de arrendamento rural](https://micheleto-product.github.io/consullex_site/artigos/contrato-de-arrendamento-rural.html)
 
+- [Contrato de comodato](https://micheleto-product.github.io/consullex_site/artigos/contrato-de-comodato.html)
+
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
 - [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)
