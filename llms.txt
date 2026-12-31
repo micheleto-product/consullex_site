@@ -56,6 +56,9 @@
 - [Alteração de contrato social](https://micheleto-product.github.io/consullex_site/artigos/alteracao-de-contrato-social.html)
 - [Encerramento de empresa](https://micheleto-product.github.io/consullex_site/artigos/encerramento-de-empresa-baixa.html)
 
+- [Dissolução parcial de sociedade](https://micheleto-product.github.io/consullex_site/artigos/dissolucao-parcial-de-sociedade.html)
+- [Contrato de arrendamento rural](https://micheleto-product.github.io/consullex_site/artigos/contrato-de-arrendamento-rural.html)
+
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
 - [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)
