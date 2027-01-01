@@ -89,3 +89,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #1db5
 .triagem-resultado h3{margin:0 0 10px;color:#0d1b2a}
 .triagem-resultado ul{margin:0 0 12px;padding-left:20px;line-height:1.9}
 .triagem-resultado p{margin:0}
+
+/* Continuar lendo (histórico local na home) */
+.continuar-lendo{max-width:960px;margin:24px auto;padding:20px;border:1px solid #d7e0ea;border-radius:16px;background:#f4f8fc}
+.continuar-lendo h2{margin:0 0 12px;font-size:1.25rem}
+.continuar-lista{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.continuar-lista a{display:block;padding:12px 14px;border-radius:10px;background:#fff;color:#0d1b2a;text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+.continuar-lista a:focus-visible,.continuar-limpar:focus-visible{outline:3px solid #1b6ac9;outline-offset:2px}
+.continuar-limpar{margin-top:12px;background:none;border:0;color:#44566b;text-decoration:underline;cursor:pointer;padding:8px 4px;font:inherit}
+@media (max-width:640px){.continuar-lendo{margin:16px;padding:16px}}
