@@ -63,6 +63,10 @@
 
 - [Usucapião extrajudicial](https://micheleto-product.github.io/consullex_site/artigos/usucapiao-extrajudicial.html)
 
+- [Assinatura eletrônica de contratos](https://micheleto-product.github.io/consullex_site/artigos/assinatura-eletronica-de-contratos.html)
+
+- [Banco de horas e horas extras](https://micheleto-product.github.io/consullex_site/artigos/banco-de-horas-e-horas-extras.html)
+
 ## Institucional
 - [Política de privacidade](https://micheleto-product.github.io/consullex_site/privacidade.html)
 - [Termos de uso](https://micheleto-product.github.io/consullex_site/termos.html)
